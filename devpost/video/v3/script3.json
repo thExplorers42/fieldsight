@@ -1,0 +1,23 @@
+{
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model": "eleven_v3",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.0,
+  "use_speaker_boost": true
+ },
+ "seed": 23,
+ "lines": [
+  [
+   "o1",
+   "[quietly] The first sick plant never looks like an emergency.",
+   1.0
+  ],
+  [
+   "vm2",
+   "[warmly] An agronomist's eye for every small farmer... so one disease never wipes out a season.",
+   1.0
+  ]
+ ]
+}

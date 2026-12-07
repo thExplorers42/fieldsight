@@ -1,3 +1,20 @@
+# v3 (02:45 IST, first-frame look)
+
+- **Look:** Skills Atlas `first-frame` system throughout: grey card ground (#9a9a95), ink type, paper labels (#f3f2ee), chinagraph-yellow marks (#f4d20b), Familjen Grotesk display + Courier Prime screenplay type, feTurbulence grain and vignette. Sluglines ("EXT. FAMILY PLOT — 6:04 AM", "EXT. ROW 3, FAMILY PLOT — DAWN", "EXT. SMALL FARMS — EVERYWHERE", "INT. LENS STUDIO 5.25.1 — THE BUILD"). Preview footage sits in black film frames with "TAKE nn · LENS STUDIO PREVIEW" paper labels.
+- **Person:** one consistent farmer in four photoreal FLUX stills (walking his chilli plot; holding a spotted leaf; worried profile; calm at the end), slow push-ins with grain. Pain: farmer2 → farmer1 → farmer3 → stat card over farmer3. Vision and end title: farmer4.
+- **Lines:** opening "The first sick plant never looks like an emergency."; close "An agronomist's eye for every small farmer, so one disease never wipes out a season." then "Fieldsight. Your field, read at a glance." No umbrella line.
+
+# v2 recut (02:25 IST, Saurabh's notes): what changed
+
+Film v2 is 2:44.6. v1 is kept as `devpost/video/final_v1.mp4`; the v1 brief and beat table below are kept for reference.
+- **Pain, 0:00–0:31.** Opens on "The first sick plant never looks like an emergency." Then the grower walks past plant 2 (dawn1 → dawn2 close-up of spots → new dawn3: blight spread down the row). A quiet journal note: "40% of the world's crops can be lost to pests and disease … and small farms grow about a third of the world's food" (FAO/IPPC 2021; FAO/Lowder et al. 2021). VO: "Pests and diseases take up to forty percent of the world's crops. And most of that food is grown on small farms… like mine." Then ~1.6 s of ambience only.
+- **Mission, 0:27–0:41**, a journal page: "An agronomist's eye for every small farmer… so one disease never wipes out a season, without expensive lab tests. This Lens is our first real step."
+- **Turn:** "What if I could see it on day one… right where it grows?" over the arrival clip and the title.
+- **Chapters trimmed**: rec-05 and rec-08 dropped; Walk/Mark/Map/Plan kept, with shorter lines.
+- **Vision, 1:56–2:13**: a new wide illustration of many small farms at sunrise (dawn4), slow push: "Now picture every row… everywhere." / "The first sick plant, found on day one… not day ten." / closing on the mission line, on screen and in voice: "An agronomist's eye for every small farmer, so one disease never wipes out a season." Then the title card: "Fieldsight. Your field, read at a glance."
+- **Process montage, 2:19–2:40**: one pinned build-journal board (same paper, Caveat + Lora, ink/clay/sage, grain and vignette). Cards arrive with eased motion: i. the design brief (typeset quote), ii. the MCP VirtualScene apply line, iii. the bed before → after (v4-02 soil log → after-03 raised bed), iv. LEAF scenario ticks with a "12 / 12 PASSED · 4 scenarios · 3 runs" stamp, and a contact strip of six gallery stills.
+- **Voice:** ElevenLabs eleven_v3 (Brian) with emotion tags and pauses, one take plus one mission take, both level-matched (`devpost/video/v3/`).
+
 # Fieldsight demo film: story brief, beats, shot list, VO
 
 Film: `devpost/video/final.mp4` (1920×1080, 30 fps, ~2:17). Format: **field-journal documentary**. Built in Remotion

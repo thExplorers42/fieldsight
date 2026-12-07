@@ -29,7 +29,7 @@ Fieldsight is the Lens's name (Saurabh Gupta, Shiwani Mishra). The Lens Studio p
 - Ink and Ivory (Saurabh's earlier team project): the idea of leaving a clear trace of a person's work in the space. Used here as an idea only.
 - The kit's `freegen` image-to-3D approach: the technique of image → TRELLIS → cleanup, adapted into `tools/trellis_hero.py` and rewritten for this project.
 
-- Demo film (`devpost/video/final.mp4`): narration voice AI-generated with ElevenLabs (premade voice "Brian", eleven_multilingual_v2); light folk-guitar music bed AI-generated with ElevenLabs Music; two dawn illustrations AI-generated with FLUX.2-pro on Azure AI Foundry (no real person); fonts Caveat, Lora, JetBrains Mono (Google Fonts, SIL OFL).
+- Demo film (`devpost/video/final.mp4`): narration voice AI-generated with ElevenLabs (premade voice "Brian"; v1 eleven_multilingual_v2, v2 eleven_v3); light folk-guitar music bed AI-generated with ElevenLabs Music; v1 dawn illustrations and v2/v3 photoreal farmer stills AI-generated with FLUX.2-pro on Azure AI Foundry (not a real person); v3 type Familjen Grotesk and Courier Prime (SIL OFL, files from the Skills Atlas first-frame exhibit), v1 type Caveat, Lora, JetBrains Mono (Google Fonts, SIL OFL). v3 look follows Saurabh's Skills Atlas `first-frame` exhibit (craft only).
 
 ## Not used
 

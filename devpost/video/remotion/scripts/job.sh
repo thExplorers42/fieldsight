@@ -14,7 +14,7 @@ for c in tl["clips"]:
 print("clips ok")
 PY
 echo "== mix"
-python3 scripts/mix.py src/timeline.json "$IN/vo" "$IN/music_bed.mp3" "$IN/sfx" "$OUT/mix.wav"
+python3 scripts/mix.py src/timeline.json "$IN/vo3" "$IN/music_bed.mp3" "$IN/sfx" "$OUT/mix.wav"
 echo "== deps"
 sudo apt-get update -qq >/dev/null 2>&1 || true
 for p in libnss3 libatk1.0-0t64 libatk1.0-0 libatk-bridge2.0-0t64 libatk-bridge2.0-0 libcups2t64 libcups2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libpango-1.0-0 libcairo2 libasound2t64 libasound2 libdrm2 libxshmfence1; do
@@ -27,5 +27,5 @@ npx remotion still src/index.ts Thumb "$OUT/thumbnail.png" --log=warn
 npx remotion render src/index.ts Fieldsight out/silent.mp4 --concurrency=14 --crf=17 --timeout=120000 --log=warn
 ffmpeg -y -v error -i out/silent.mp4 -i "$OUT/mix.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart "$OUT/final.mp4"
 ffmpeg -v info -i "$OUT/final.mp4" -af ebur128=peak=true -f null - 2>&1 | tail -14 > "$OUT/loudness.txt"
-for t in 4 12 22 34 47 66 76 93 108 118 126 134; do ffmpeg -v error -ss $t -i "$OUT/final.mp4" -frames:v 1 -vf scale=960:-1 "$OUT/f_$t.jpg"; done
+for t in 3 10 14 20 33 45 60 90 116 128 132 137 142 150 157 163; do ffmpeg -v error -ss $t -i "$OUT/final.mp4" -frames:v 1 -vf scale=960:-1 "$OUT/f_$t.jpg"; done
 echo DONE

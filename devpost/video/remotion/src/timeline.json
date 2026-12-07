@@ -1,36 +1,59 @@
 {
  "fps": 30,
- "total": 137.5,
+ "total": 165.2,
  "scenes": [
   {
    "type": "illus",
-   "src": "dawn1.png",
    "start": 0.0,
-   "end": 8.6,
+   "end": 12.93,
+   "src": "farmer2.png",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "origin": "45% 40%",
+   "note": "EXT. FAMILY PLOT \u2014 6:04 AM"
+  },
+  {
+   "type": "illus",
+   "start": 12.93,
+   "end": 16.855,
+   "src": "farmer1.png",
+   "zoom": [
+    1.02,
+    1.1
+   ],
+   "origin": "40% 45%",
+   "note": "PLANT 2"
+  },
+  {
+   "type": "illus",
+   "start": 16.855,
+   "end": 20.565,
+   "src": "farmer3.png",
    "zoom": [
     1.0,
     1.07
    ],
-   "origin": "30% 45%",
-   "note": "Row 3 \u00b7 6:04 am"
+   "origin": "35% 40%",
+   "note": "TEN DAYS LATER"
   },
   {
-   "type": "illus",
-   "src": "dawn2.png",
-   "start": 8.6,
-   "end": 16.0,
-   "zoom": [
-    1.04,
-    1.12
-   ],
-   "origin": "45% 50%",
-   "note": "\u201csome yellowing\u201d \u2026 which plant?"
+   "type": "stat",
+   "start": 20.565,
+   "end": 31.13,
+   "src": "farmer3.png"
+  },
+  {
+   "type": "mission",
+   "start": 31.13,
+   "end": 45.17
   },
   {
    "type": "clip",
    "src": "clips/c01.mp4",
-   "start": 16.0,
-   "end": 26.0,
+   "start": 45.17,
+   "end": 54.57,
    "chapter": null,
    "note": null,
    "title": true
@@ -38,8 +61,8 @@
   {
    "type": "clip",
    "src": "clips/c02.mp4",
-   "start": 26.0,
-   "end": 30.6,
+   "start": 54.57,
+   "end": 59.875,
    "chapter": "Walk",
    "note": "Pinch a plant: a card opens beside the leaf",
    "title": false
@@ -47,8 +70,8 @@
   {
    "type": "clip",
    "src": "clips/c03.mp4",
-   "start": 30.6,
-   "end": 41.0,
+   "start": 59.875,
+   "end": 68.015,
    "chapter": "Walk",
    "note": "Plant 2 \u00b7 leaf spot? It shows how sure. My call.",
    "title": false
@@ -56,26 +79,17 @@
   {
    "type": "clip",
    "src": "clips/c04.mp4",
-   "start": 41.0,
-   "end": 46.2,
+   "start": 68.015,
+   "end": 73.97,
    "chapter": "Mark",
    "note": "\u25b2 Spots: a triangle, a stake on the stem",
    "title": false
   },
   {
    "type": "clip",
-   "src": "clips/c05.mp4",
-   "start": 46.2,
-   "end": 50.1,
-   "chapter": "Mark",
-   "note": "Plant 4 \u2026",
-   "title": false
-  },
-  {
-   "type": "clip",
    "src": "clips/c06.mp4",
-   "start": 50.1,
-   "end": 55.9,
+   "start": 73.97,
+   "end": 78.97,
    "chapter": "Mark",
    "note": "\u25a0 Yellowing: shape and word, never colour alone",
    "title": false
@@ -83,26 +97,17 @@
   {
    "type": "clip",
    "src": "clips/c07.mp4",
-   "start": 55.9,
-   "end": 61.9,
+   "start": 78.97,
+   "end": 84.17,
    "chapter": "Mark",
    "note": "Look back: the trouble shows itself",
    "title": false
   },
   {
    "type": "clip",
-   "src": "clips/c08.mp4",
-   "start": 61.9,
-   "end": 67.9,
-   "chapter": "Map",
-   "note": "Row summary",
-   "title": false
-  },
-  {
-   "type": "clip",
    "src": "clips/c09.mp4",
-   "start": 67.9,
-   "end": 72.7,
+   "start": 84.17,
+   "end": 89.17,
    "chapter": "Map",
    "note": "Flagged plants glow",
    "title": false
@@ -110,8 +115,8 @@
   {
    "type": "clip",
    "src": "clips/c10.mp4",
-   "start": 72.7,
-   "end": 80.9,
+   "start": 89.17,
+   "end": 96.77,
    "chapter": "Map",
    "note": "Section 2 is dry \u2192 water there",
    "title": false
@@ -119,8 +124,8 @@
   {
    "type": "clip",
    "src": "clips/c11.mp4",
-   "start": 80.9,
-   "end": 88.5,
+   "start": 96.77,
+   "end": 103.45,
    "chapter": "Map",
    "note": "Nitrogen? \u2192 a soil test, not a guess",
    "title": false
@@ -128,8 +133,8 @@
   {
    "type": "clip",
    "src": "clips/c12.mp4",
-   "start": 88.5,
-   "end": 97.1,
+   "start": 103.45,
+   "end": 111.45,
    "chapter": "Plan",
    "note": "Leave the row with a plan",
    "title": false
@@ -137,187 +142,252 @@
   {
    "type": "clip",
    "src": "clips/c13.mp4",
-   "start": 97.1,
-   "end": 103.7,
+   "start": 111.45,
+   "end": 116.05,
    "chapter": "Plan",
    "note": "Water here \u00b7 Re-check \u00b7 Soil test",
    "title": false
   },
   {
+   "type": "vision",
+   "start": 116.05,
+   "end": 132.57,
+   "src": "farmer4.png",
+   "umbAt": 9.055
+  },
+  {
    "type": "illus",
-   "src": "dawn1.png",
-   "start": 103.7,
-   "end": 114.7,
+   "start": 132.57,
+   "end": 138.065,
+   "src": "farmer4.png",
    "zoom": [
-    1.12,
+    1.08,
     1.0
    ],
-   "origin": "60% 30%",
-   "note": "Tomorrow, 6:00 \u2192 start at plant 4",
-   "endTitle": true
+   "origin": "60% 40%",
+   "endTitle": true,
+   "endAt": 0.2
   },
   {
-   "type": "clad",
-   "start": 114.7,
-   "end": 118.9,
-   "idx": 0
-  },
-  {
-   "type": "clad",
-   "start": 118.9,
-   "end": 122.9,
-   "idx": 1
-  },
-  {
-   "type": "clad",
-   "start": 122.9,
-   "end": 126.9,
-   "idx": 2
-  },
-  {
-   "type": "clad",
-   "start": 126.9,
-   "end": 131.5,
-   "idx": 3
+   "type": "board",
+   "start": 138.065,
+   "end": 158.845
   },
   {
    "type": "credits",
-   "start": 131.5,
-   "end": 137.5
+   "start": 158.845,
+   "end": 165.2
   }
  ],
  "vo": [
   {
+   "id": "o1",
+   "dir": "vo4",
+   "at": 0.9,
+   "end": 4.055
+  },
+  {
    "id": "h1",
-   "at": 1.0,
-   "end": 2.835
+   "dir": "vo",
+   "at": 4.855,
+   "end": 7.2
   },
   {
    "id": "h2",
-   "at": 3.4,
-   "end": 7.19
+   "dir": "vo",
+   "at": 8.0,
+   "end": 12.13
   },
   {
    "id": "h3",
-   "at": 8.9,
-   "end": 15.295
+   "dir": "vo",
+   "at": 13.23,
+   "end": 16.255
   },
   {
-   "id": "i1",
-   "at": 17.0,
-   "end": 20.425
+   "id": "h4",
+   "dir": "vo",
+   "at": 17.155,
+   "end": 19.665
+  },
+  {
+   "id": "s1",
+   "dir": "vo",
+   "at": 21.065,
+   "end": 24.88
+  },
+  {
+   "id": "s2",
+   "dir": "vo",
+   "at": 25.78,
+   "end": 29.53
+  },
+  {
+   "id": "mi1",
+   "dir": "vo2",
+   "at": 31.73,
+   "end": 41.26
+  },
+  {
+   "id": "mi2",
+   "dir": "vo2",
+   "at": 42.06,
+   "end": 44.57
+  },
+  {
+   "id": "t1",
+   "dir": "vo",
+   "at": 45.77,
+   "end": 49.155
   },
   {
    "id": "w1",
-   "at": 26.9,
-   "end": 30.78
+   "dir": "vo",
+   "at": 54.97,
+   "end": 59.375
   },
   {
    "id": "w2",
-   "at": 31.5,
-   "end": 39.195
+   "dir": "vo",
+   "at": 60.475,
+   "end": 67.415
   },
   {
    "id": "m1",
-   "at": 41.7,
-   "end": 46.29
+   "dir": "vo",
+   "at": 68.515,
+   "end": 73.47
   },
   {
    "id": "m2",
-   "at": 46.6,
-   "end": 52.82
+   "dir": "vo",
+   "at": 74.47,
+   "end": 77.985
   },
   {
    "id": "m3",
-   "at": 56.9,
-   "end": 60.125
+   "dir": "vo",
+   "at": 79.57,
+   "end": 82.195
   },
   {
    "id": "p1",
-   "at": 62.8,
-   "end": 67.405
+   "dir": "vo",
+   "at": 84.67,
+   "end": 88.34
   },
   {
    "id": "p2",
-   "at": 73.5,
-   "end": 79.335
+   "dir": "vo",
+   "at": 89.77,
+   "end": 94.58
   },
   {
    "id": "p3",
-   "at": 81.5,
-   "end": 87.93
+   "dir": "vo",
+   "at": 97.27,
+   "end": 102.75
   },
   {
    "id": "l1",
-   "at": 89.4,
-   "end": 97.31
+   "dir": "vo",
+   "at": 104.05,
+   "end": 110.705
   },
   {
-   "id": "e1",
-   "at": 104.5,
-   "end": 109.215
+   "id": "v1",
+   "dir": "vo",
+   "at": 116.85,
+   "end": 119.58
+  },
+  {
+   "id": "v2",
+   "dir": "vo",
+   "at": 120.28,
+   "end": 124.405
+  },
+  {
+   "id": "vm2",
+   "dir": "vo4",
+   "at": 125.105,
+   "end": 131.17
   },
   {
    "id": "e2",
-   "at": 110.3,
-   "end": 113.935
+   "dir": "vo",
+   "at": 133.47,
+   "end": 136.865
   },
   {
    "id": "c1",
-   "at": 115.3,
-   "end": 123.745
+   "dir": "vo5",
+   "at": 138.665,
+   "end": 149.67
+  },
+  {
+   "id": "c1b",
+   "dir": "vo6",
+   "at": 150.57,
+   "end": 154.04
   },
   {
    "id": "c2",
-   "at": 127.0,
-   "end": 129.99
+   "dir": "vo",
+   "at": 154.94,
+   "end": 157.845
+  },
+  {
+   "id": "c3",
+   "dir": "vo6",
+   "at": 159.345,
+   "end": 163.9
   }
  ],
  "sfx": [
   {
    "file": "ambience_field.mp3",
    "at": 0.0,
-   "gain": 0.35
+   "gain": 0.4
   },
   {
    "file": "arrival.wav",
-   "at": 16.2,
+   "at": 45.37,
    "gain": 0.5
   },
   {
    "file": "leaf_open.wav",
-   "at": 30.75,
+   "at": 60.025,
    "gain": 0.45
   },
   {
    "file": "leaf_mark.wav",
-   "at": 41.5,
+   "at": 68.515,
    "gain": 0.5
   },
   {
    "file": "leaf_mark.wav",
-   "at": 50.6,
+   "at": 74.47,
    "gain": 0.5
   },
   {
    "file": "row_summary.wav",
-   "at": 62.1,
+   "at": 84.37,
    "gain": 0.5
   },
   {
    "file": "map_open.wav",
-   "at": 72.85,
+   "at": 89.32,
    "gain": 0.45
   },
   {
    "file": "soft_confirm.wav",
-   "at": 88.7,
+   "at": 103.65,
    "gain": 0.45
   },
   {
    "file": "finale.wav",
-   "at": 109.1,
-   "gain": 0.35
+   "at": 116.35,
+   "gain": 0.3
   }
  ],
  "clips": [
@@ -325,79 +395,67 @@
    "id": "c01",
    "src": "rec-01-arrival.mp4",
    "rate": 0.9,
-   "dur": 10.0
+   "dur": 9.4
   },
   {
    "id": "c02",
    "src": "rec-02-plant1-prompt.mp4",
    "rate": 0.8,
-   "dur": 4.6
+   "dur": 5.305000000000001
   },
   {
    "id": "c03",
    "src": "rec-03-p2-card.mp4",
    "rate": 0.72,
-   "dur": 10.4
+   "dur": 8.14
   },
   {
    "id": "c04",
    "src": "rec-04-p2-mark.mp4",
    "rate": 0.8,
-   "dur": 5.2
-  },
-  {
-   "id": "c05",
-   "src": "rec-05-p4-card.mp4",
-   "rate": 0.9,
-   "dur": 3.9
+   "dur": 5.955
   },
   {
    "id": "c06",
    "src": "rec-06-p4-mark.mp4",
-   "rate": 0.75,
-   "dur": 5.8
+   "rate": 0.8,
+   "dur": 5.0
   },
   {
    "id": "c07",
    "src": "rec-07-trail-lookback.mp4",
-   "rate": 0.72,
-   "dur": 6.0
-  },
-  {
-   "id": "c08",
-   "src": "rec-08-summary.mp4",
-   "rate": 0.85,
-   "dur": 6.0
+   "rate": 0.75,
+   "dur": 5.2
   },
   {
    "id": "c09",
    "src": "rec-09-hotspots.mp4",
-   "rate": 0.85,
-   "dur": 4.8
+   "rate": 0.8,
+   "dur": 5.0
   },
   {
    "id": "c10",
    "src": "rec-10-map-water.mp4",
    "rate": 0.75,
-   "dur": 8.2
+   "dur": 7.6
   },
   {
    "id": "c11",
    "src": "rec-11-map-nutrient.mp4",
-   "rate": 0.66,
-   "dur": 7.6
+   "rate": 0.7,
+   "dur": 6.680000000000001
   },
   {
    "id": "c12",
    "src": "rec-12-plan-finale.mp4",
    "rate": 0.75,
-   "dur": 8.6
+   "dur": 8.0
   },
   {
    "id": "c13",
    "src": "rec-13-plan-walk.mp4",
-   "rate": 0.62,
-   "dur": 6.6
+   "rate": 0.7,
+   "dur": 4.6
   }
  ]
 }

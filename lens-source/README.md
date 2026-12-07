@@ -2,11 +2,13 @@
 
 **Your field, read at a glance.**
 
+> **An agronomist's eye for every small farmer, so one disease never wipes out a season.** No expensive lab test, just the row in front of you. This Lens is the first step: it runs in Preview, and its stand-ins are labelled.
+
 A Snap Spectacles (SPECS) Lens for scouting a crop row. You walk a raised bed of five chilli plants, pinch **Mark what I see** at each one, and the mark stays on that plant's stem. Flagged plants glow, so the row's hotspots show at a glance. You finish by leaving a plan in the row.
 
 [![Watch the Fieldsight film](../devpost/video/thumbnail.png)](<YOUTUBE_URL>)
 
-**[Watch the film (2:18)](<YOUTUBE_URL>)** · Team: Saurabh Gupta, Shiwani Mishra
+**[Watch the film (2:45)](<YOUTUBE_URL>)** · Team: Saurabh Gupta, Shiwani Mishra
 
 ![Lens Studio 5.25.1](https://img.shields.io/badge/Lens%20Studio-5.25.1-blue) ![Runs in Lens Studio Preview](https://img.shields.io/badge/runs%20in-Lens%20Studio%20Preview-informational) ![LEAF 12/12](https://img.shields.io/badge/LEAF-12%2F12%20(4%20scenarios%20x%203%20runs)-brightgreen) ![Not tested on glasses](https://img.shields.io/badge/glasses-not%20tested-lightgrey)
 

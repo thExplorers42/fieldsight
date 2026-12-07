@@ -1,0 +1,17 @@
+{
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model": "eleven_v3",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.0,
+  "use_speaker_boost": true
+ },
+ "lines": {
+  "c1": {
+   "text": "We built it with Lens Studio's AI tools. A design brief... a 3D scene, built through M C P... and tests that walk the row, plant by plant.",
+   "dur": 11.005,
+   "loud_before": -18.3
+  }
+ }
+}

@@ -36,7 +36,7 @@ Saurabh directed every decision. Claude Code agents wrote the TypeScript, the Bl
 
 ## Links
 
-- Demo video (public YouTube, under 3 min): `<YOUTUBE_URL>` (not yet uploaded)
+- Demo video (public YouTube, under 3 min): https://youtu.be/9zEg6_pXftw (not yet uploaded)
 - Repository: github.com/thExplorers42/fieldsight (not yet pushed; needs Saurabh's go-ahead; a private repo must be shared with the Devpost-listed reviewers)
 - README: `lens-source/README.md`; planning documents: `devpost/`.
 

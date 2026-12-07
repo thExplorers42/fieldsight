@@ -1,0 +1,23 @@
+{
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model": "eleven_v3",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.0,
+  "use_speaker_boost": true
+ },
+ "seed": 23,
+ "lines": [
+  [
+   "c1b",
+   "We rebuilt the raised bed by script, at real scale.",
+   0.8
+  ],
+  [
+   "c3",
+   "Fieldsight. Made by Saurabh Gupta and Shiwani Mishra.",
+   0.5
+  ]
+ ]
+}

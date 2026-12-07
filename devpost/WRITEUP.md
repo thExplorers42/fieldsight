@@ -1,6 +1,6 @@
 # Fieldsight: Your field, read at a glance.
 
-**Team:** Saurabh Gupta, Shiwani Mishra · **Watch the film (2:18):** `<YOUTUBE_URL>` · **Code:** github.com/thExplorers42/fieldsight
+**Team:** Saurabh Gupta, Shiwani Mishra · **Watch the film (2:45):** https://youtu.be/9zEg6_pXftw · **Code:** github.com/thExplorers42/fieldsight
 
 > **Who it's for.** Smallholder growers and extension workers who scout crop rows by eye and then have to say *which plant* needed a second look. (This is an assumed audience. We have not tested it with growers.)
 
@@ -10,6 +10,10 @@
 > 3. **Not done:** no glasses, no real field, no real growers, no trained model. The Lens never diagnoses and never gives a dose.
 
 ## Inspiration
+
+The first sick plant never looks like an emergency. By the time it does, the row has paid for it. Fieldsight's mission is **an agronomist's eye for every small farmer, so one disease never wipes out a season**, without waiting on an expensive lab test.
+
+FAO estimates that up to 40% of global crop production is lost to plant pests and diseases each year, and that farms under two hectares produce about 35% of the world's food ([FAO, 2021](https://www.fao.org/newsroom/detail/Climate-change-fans-spread-of-pests-and-threatens-plants-and-crops-new-FAO-study/en); [FAO, 2021](https://www.fao.org/newsroom/detail/Small-family-farmers-produce-a-third-of-the-world-s-food/en)). Fieldsight is a first, honest step toward that mission.
 
 Small farms feed a lot of people, and one bad patch can wipe out a season's income. Scouting is still done by eye, and the notes that come out of it are vague: "some yellowing, middle of the row." The next person cannot tell which plant that was.
 

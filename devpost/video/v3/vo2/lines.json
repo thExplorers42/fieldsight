@@ -1,0 +1,27 @@
+{
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model": "eleven_v3",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.0,
+  "use_speaker_boost": true
+ },
+ "lines": {
+  "mi1": {
+   "text": "[earnest] So that's what we're building toward. An agronomist's eye for every small farmer... so one disease never wipes out a season, without expensive lab tests.",
+   "dur": 9.53,
+   "loud_before": -18.8
+  },
+  "mi2": {
+   "text": "This Lens is our first real step.",
+   "dur": 2.51,
+   "loud_before": -18.6
+  },
+  "vm": {
+   "text": "An agronomist's eye for every small farmer... so no season is lost to one disease.",
+   "dur": 6.03,
+   "loud_before": -18.5
+  }
+ }
+}

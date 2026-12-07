@@ -10,7 +10,7 @@ n = 1
 f.append(f"[0:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.42,afade=t=in:d=2.5,afade=t=out:st={T-2.2}:d=2.2,apad=whole_dur={T},atrim=0:{T}[mus]")
 vo_labels = []
 for v in tl["vo"]:
-    ins += ["-i", f"{vod}/{v['id']}.wav"]; d = int(v["at"] * 1000)
+    ins += ["-i", f"{vod}/{v.get('dir', '.')}/{v['id']}.wav"]; d = int(v["at"] * 1000)
     f.append(f"[{n}:a]aresample=48000,aformat=channel_layouts=stereo,volume=1.6,adelay={d}|{d}[v{n}]"); vo_labels.append(f"[v{n}]"); n += 1
 f.append("".join(vo_labels) + f"amix=inputs={len(vo_labels)}:normalize=0,apad=whole_dur={T}[vob]")
 f.append("[vob]asplit=2[vo1][vo2]")
