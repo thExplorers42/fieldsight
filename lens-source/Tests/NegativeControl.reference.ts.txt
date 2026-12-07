@@ -1,0 +1,17 @@
+import { Scenario } from "Leaf.lspkg/Scenarios/scenario/Scenario";
+import { expect } from "Leaf.lspkg/Utils/common/Expect";
+import { RowDriver, shown } from "./RowTestSupport";
+
+/** Temporary negative control: this expectation is false on purpose and must fail. */
+@component
+export class RowNegativeControlScenario extends Scenario {
+  async run(): Promise<void> {
+    const d = new RowDriver();
+    try {
+      await d.begin();
+      expect(shown("Summary")).toBe(true);
+    } finally {
+      d.end();
+    }
+  }
+}

@@ -1,0 +1,128 @@
+- !<AssetImportMetadata/72e55f37-78e4-4776-a507-fd848dfdc910>
+  ImportedAssetIds:
+    .hidden/Material 1: !<reference> 6219ad55-b3f4-496d-83b3-9ea0f8234466
+    26ba073d67b9d0dd: !<reference> 34eeb115-f4aa-4cb0-b0e6-0df54dc3a981
+    32964bc0f6e76510: !<reference> db1c9edd-3a9e-46fd-bc7a-5870466d046d
+    88ab437fd121cc69: !<reference> a22d1f72-1a60-492c-a6c5-d2e1ec667666
+    8c2c6f3cf8d060fd: !<reference> d50c8ead-4bf2-4db3-b5b5-0c33036cf582
+    Materials/Material 1: !<reference> ee135bcc-b592-4543-add0-ceadef68f62f
+    Materials/Material 1|Material 1|GraphPassInfo: !<reference> 80f520fe-f77f-444a-a6f0-e127f36508b2
+    Meshes/Mesh 1: !<reference> a7d3e84b-41f3-4612-b9e6-1a7a05072f78
+    Scene: !<reference> a8d3a6c0-6efd-41cd-9427-1492fe21f7f1
+    af4e279ff83e6714: !<reference> f5db2990-06d9-43c9-be68-88c3b4683672
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> a8d3a6c0-6efd-41cd-9427-1492fe21f7f1
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 79681caa-1737-46b7-93af-0ae1f8f33714
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/34eeb115-f4aa-4cb0-4f19-f20ab23c567e>
+  PrefabRemaps:
+    []
+  Name: TapeYellowing
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a22d1f72-1a60-492c-593a-2d1e13998999
+  Components:
+    []
+- !<ObjectPrefabAssetData/79681caa-1737-46b7-93af-0ae1f8f33714>
+  Prototype: !<ObjectOwner/29bf2a3b-62c5-4c38-a55c-ff28df55d6ad>
+    PackagePath: ""
+    objects:
+      - !<own> 34eeb115-f4aa-4cb0-4f19-f20ab23c567e
+- !<SceneObject/a22d1f72-1a60-492c-593a-2d1e13998999>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d50c8ead-4bf2-4db3-4a4a-f3ccfc930a7d
+  Components:
+    []
+- !<SceneObject/d50c8ead-4bf2-4db3-4a4a-f3ccfc930a7d>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> db1c9edd-3a9e-46fd-4385-a78fb992fb92
+  Components:
+    []
+- !<SceneObject/db1c9edd-3a9e-46fd-4385-a78fb992fb92>
+  PrefabRemaps:
+    []
+  Name: TapeYellowing
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> f5db2990-06d9-43c9-4197-773c4b97c98d
+- !<RenderMeshVisual/f5db2990-06d9-43c9-4197-773c4b97c98d>
+  PrefabRemaps:
+    []
+  Name: ""
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ee135bcc-b592-4543-add0-ceadef68f62f
+  Mesh: !<reference> a7d3e84b-41f3-4612-b9e6-1a7a05072f78
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

@@ -1,0 +1,184 @@
+- !<AssetImportMetadata/77fee4ae-5229-4cb4-b0b1-41df14d6c186>
+  ImportedAssetIds:
+    .hidden/Material_0: !<reference> d80aab8f-3939-4639-8ddf-1f8d151b8f8d
+    26ba073d67b9d0dd: !<reference> 7f1beaf3-29e7-48c9-9f9e-12b1fd246c73
+    657c264db4d38ac9: !<reference> c1240d3a-ae5a-499a-ab29-afa87316e2d6
+    88ab437fd121cc69: !<reference> 29407d63-96ca-4bb5-be2d-61aa4a8861d3
+    9531fb00a77590f6: !<reference> 12fabc52-773e-459b-863d-fcc933266f7f
+    967f84dae4b61da7: !<reference> 50ff554b-31bb-4653-80cd-a745fd535a5b
+    Materials/Material_0: !<reference> e4a2e13a-b3de-4935-9a2d-70dd107185cb
+    Materials/Material_0|Material_0|GraphPassInfo: !<reference> 6908dc11-d76f-457a-8e4b-e5a78d1b51ff
+    Materials/PotSoil: !<reference> cafb0d03-122a-4f09-aa4b-f996637429d9
+    Materials/PotSoil|PotSoil|GraphPassInfo: !<reference> c3510d55-b54e-4da9-821f-e681d9681e6d
+    Materials/Terracotta: !<reference> 3d85aa0e-d0b3-41b6-bc7c-e1f38db6bd7c
+    Materials/Terracotta|Terracotta|GraphPassInfo: !<reference> c8d62935-84b0-4abd-bc52-4a9011635000
+    Meshes/geometry_0: !<reference> 6e45fecf-660a-4c28-8bdc-f26705f4c107
+    Meshes/geometry_01: !<reference> b6f72efb-e173-4acf-9232-daaa52272086
+    Meshes/geometry_02: !<reference> c1059941-7c97-456a-b46c-2e92299021af
+    Scene: !<reference> 9d77a850-fb05-405d-a137-6bc7ac8a7dc8
+    Textures/brown_mud_dry_diff_1k: !<reference> 4077c14e-a67f-4201-83c1-3fb6340ab434
+    Textures/hero_albedo: !<reference> a215097a-da08-4b30-948a-13433410b5cd
+    a6f179c3d3c0a8b0: !<reference> 4c44f809-763e-47e4-b58c-86b2a78bd4ff
+    e0cfef50e47e8858: !<reference> c27a9e7f-f687-45c5-b3d1-d1f0f6ebd7c3
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 9d77a850-fb05-405d-a137-6bc7ac8a7dc8
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 2fc9c543-b73a-4245-80a0-f1a757fbe2ac
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      jpg: Performance Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/12fabc52-773e-459b-79c2-0336ccd99080>
+  PrefabRemaps:
+    []
+  Name: geometry_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e4a2e13a-b3de-4935-9a2d-70dd107185cb
+  Mesh: !<reference> 6e45fecf-660a-4c28-8bdc-f26705f4c107
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/29407d63-96ca-4bb5-41d2-9e55b5779e2c>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c1240d3a-ae5a-499a-54d6-50578ce91d29
+  Components:
+    []
+- !<ObjectPrefabAssetData/2fc9c543-b73a-4245-80a0-f1a757fbe2ac>
+  Prototype: !<ObjectOwner/2f6f653c-722d-4b78-93d2-73f83bfe02d8>
+    PackagePath: ""
+    objects:
+      - !<own> 7f1beaf3-29e7-48c9-6061-ed4e02db938c
+- !<RenderMeshVisual/4c44f809-763e-47e4-4a73-794d58742b00>
+  PrefabRemaps:
+    []
+  Name: geometry_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> cafb0d03-122a-4f09-aa4b-f996637429d9
+  Mesh: !<reference> c1059941-7c97-456a-b46c-2e92299021af
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/50ff554b-31bb-4653-7f32-58ba02aca5a4>
+  PrefabRemaps:
+    []
+  Name: geometry_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 3d85aa0e-d0b3-41b6-bc7c-e1f38db6bd7c
+  Mesh: !<reference> b6f72efb-e173-4acf-9232-daaa52272086
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/7f1beaf3-29e7-48c9-6061-ed4e02db938c>
+  PrefabRemaps:
+    []
+  Name: HeroChilli
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 29407d63-96ca-4bb5-41d2-9e55b5779e2c
+  Components:
+    []
+- !<SceneObject/c1240d3a-ae5a-499a-54d6-50578ce91d29>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c27a9e7f-f687-45c5-4c2e-2e0f0914283c
+  Components:
+    []
+- !<SceneObject/c27a9e7f-f687-45c5-4c2e-2e0f0914283c>
+  PrefabRemaps:
+    []
+  Name: HeroChilli
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 12fabc52-773e-459b-79c2-0336ccd99080
+    - !<own> 50ff554b-31bb-4653-7f32-58ba02aca5a4
+    - !<own> 4c44f809-763e-47e4-4a73-794d58742b00

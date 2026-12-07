@@ -1,0 +1,128 @@
+- !<AssetImportMetadata/d34ab736-90b6-423c-9859-16577e05e8be>
+  ImportedAssetIds:
+    .hidden/Material 1: !<reference> f03ef96f-5aec-4f26-ac23-0376df20d1fb
+    21d3b1e3c3f72fdb: !<reference> ac5f31a7-9db1-4f46-b04e-85567c84c3f9
+    26ba073d67b9d0dd: !<reference> f4896fc7-cc2a-4cc5-8296-573bc7e03551
+    88ab437fd121cc69: !<reference> c0feaa77-a6f3-49d3-baf2-73c72746d725
+    8c2c6f3cf8d060fd: !<reference> 63d45e77-cabb-42c7-aaf2-cc3d6908e970
+    Materials/Material 1: !<reference> 93bb368d-2cb2-4ec8-86b8-7e9ed03a8b66
+    Materials/Material 1|Material 1|GraphPassInfo: !<reference> b26c6c38-e5f4-4f2d-adea-142babf80a49
+    Meshes/Mesh 1: !<reference> c3a1257c-c4a8-4ad0-953a-aa6cbf985bde
+    Scene: !<reference> 8ec7d242-7df3-477b-9497-51a233cbe684
+    d734168df848b335: !<reference> 165046c9-b6d4-4b9f-903a-bb286c2ea9b2
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 8ec7d242-7df3-477b-9497-51a233cbe684
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 2bbdc802-3740-442b-a7f5-934e8fdbd127
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/165046c9-b6d4-4b9f-6fc5-44d793d1564d>
+  PrefabRemaps:
+    []
+  Name: BeaconYellowing
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ac5f31a7-9db1-4f46-4fb1-7aa9837b3c06
+- !<ObjectPrefabAssetData/2bbdc802-3740-442b-a7f5-934e8fdbd127>
+  Prototype: !<ObjectOwner/004cdf48-a8ce-4eae-a7af-98cc1b2984df>
+    PackagePath: ""
+    objects:
+      - !<own> f4896fc7-cc2a-4cc5-7d69-a8c4381fcaae
+- !<SceneObject/63d45e77-cabb-42c7-550d-33c296f7168f>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 165046c9-b6d4-4b9f-6fc5-44d793d1564d
+  Components:
+    []
+- !<RenderMeshVisual/ac5f31a7-9db1-4f46-4fb1-7aa9837b3c06>
+  PrefabRemaps:
+    []
+  Name: ""
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 93bb368d-2cb2-4ec8-86b8-7e9ed03a8b66
+  Mesh: !<reference> c3a1257c-c4a8-4ad0-953a-aa6cbf985bde
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c0feaa77-a6f3-49d3-450d-8c38d8b928da>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 63d45e77-cabb-42c7-550d-33c296f7168f
+  Components:
+    []
+- !<SceneObject/f4896fc7-cc2a-4cc5-7d69-a8c4381fcaae>
+  PrefabRemaps:
+    []
+  Name: BeaconYellowing
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c0feaa77-a6f3-49d3-450d-8c38d8b928da
+  Components:
+    []

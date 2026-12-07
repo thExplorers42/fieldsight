@@ -1,0 +1,188 @@
+- !<AssetImportMetadata/264d7d21-02eb-498b-a6a3-28aaa09f2ecf>
+  ImportedAssetIds:
+    .hidden/BedSoil: !<reference> 617a8183-06e2-4092-ab04-0de218a55784
+    26ba073d67b9d0dd: !<reference> 6289c51e-4541-4a62-a772-f8c9543490de
+    5661ee283e6fabca: !<reference> a413d4b2-0a77-4182-b033-192424d5b48a
+    657c264db4d38ac9: !<reference> 9d2d14f3-e236-44e2-bba8-dbea03af5567
+    88ab437fd121cc69: !<reference> 8355cc06-ccfd-43e3-8b9c-15d56479d9ae
+    Materials/BedSoil: !<reference> d2dcaa0c-e2f3-4a10-b3ef-fbe5ba24c46f
+    Materials/BedSoil|BedSoil|GraphPassInfo: !<reference> 2f668d72-1ac9-49da-839a-aa64a91e833c
+    Materials/DripLine: !<reference> eb2efaf2-5169-4985-9ce5-636cc071e026
+    Materials/DripLine|DripLine|GraphPassInfo: !<reference> f56007cb-4166-4534-b4c5-453f4d50a229
+    Materials/Timber: !<reference> e990bb64-631b-4089-9b1c-64d5f79b1ffe
+    Materials/Timber|Timber|GraphPassInfo: !<reference> 3860a858-b1ba-4b85-8054-89d2e2a09b2f
+    Meshes/Cube: !<reference> a8cfe8e1-3d95-44f1-a3d2-b2081ec585de
+    Meshes/Cube1: !<reference> cc1bbcb2-d98e-414a-9979-5dc6fc6f74fb
+    Meshes/Cube2: !<reference> d9bd7b3e-0e14-4b23-9d67-0b5059d2a46c
+    Scene: !<reference> fc4f2641-acd6-4ca1-8bfa-d8eab09b7d86
+    Textures/brown_mud_dry_nor_gl_1k: !<reference> d2a8382e-30fb-499f-b5ba-c436f37746a9
+    Textures/brown_mud_dry_rough_1k: !<reference> c692edd0-7c84-4176-8177-83c95930c06e
+    Textures/soil_lifted: !<reference> e38ad4ab-76ff-40c6-a241-ee221bba4ee4
+    Textures/timber_lifted: !<reference> f0f8617b-62d3-43d9-a3c6-23f81492df85
+    Textures/weathered_brown_planks_nor_gl_1k: !<reference> 61181f94-aa30-4ffd-96ca-50fd6ab858c1
+    Textures/weathered_brown_planks_rough_1k: !<reference> b90d4d7a-3438-4454-8611-419e8ebb1f62
+    b8eceb105107b238: !<reference> d604f189-f34d-4d12-affe-4aaa162bce42
+    d548c294976959f2: !<reference> 3d87b338-2ed2-4c41-a180-90857b1571ca
+    fe4da700c90601aa: !<reference> c21e3dd1-2baa-4f4d-94a9-40ba2caf65ea
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> fc4f2641-acd6-4ca1-8bfa-d8eab09b7d86
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> d05e0e6c-a656-4852-ba9f-b756c0ea4f5a
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      jpg: Performance Compression
+    Overrides:
+      {}
+- !<SceneObject/3d87b338-2ed2-4c41-5e7f-6f7a84ea8e35>
+  PrefabRemaps:
+    []
+  Name: RaisedBed
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c21e3dd1-2baa-4f4d-6b56-bf45d3509a15
+    - !<own> d604f189-f34d-4d12-5001-b555e9d431bd
+    - !<own> a413d4b2-0a77-4182-4fcc-e6dbdb2a4b75
+- !<SceneObject/6289c51e-4541-4a62-588d-0736abcb6f21>
+  PrefabRemaps:
+    []
+  Name: RaisedBed
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8355cc06-ccfd-43e3-7463-ea2a9b862651
+  Components:
+    []
+- !<SceneObject/8355cc06-ccfd-43e3-7463-ea2a9b862651>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9d2d14f3-e236-44e2-4457-2415fc50aa98
+  Components:
+    []
+- !<SceneObject/9d2d14f3-e236-44e2-4457-2415fc50aa98>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3d87b338-2ed2-4c41-5e7f-6f7a84ea8e35
+  Components:
+    []
+- !<RenderMeshVisual/a413d4b2-0a77-4182-4fcc-e6dbdb2a4b75>
+  PrefabRemaps:
+    []
+  Name: Cube
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> eb2efaf2-5169-4985-9ce5-636cc071e026
+  Mesh: !<reference> d9bd7b3e-0e14-4b23-9d67-0b5059d2a46c
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/c21e3dd1-2baa-4f4d-6b56-bf45d3509a15>
+  PrefabRemaps:
+    []
+  Name: Cube
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e990bb64-631b-4089-9b1c-64d5f79b1ffe
+  Mesh: !<reference> a8cfe8e1-3d95-44f1-a3d2-b2081ec585de
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/d05e0e6c-a656-4852-ba9f-b756c0ea4f5a>
+  Prototype: !<ObjectOwner/5f699587-7f1a-45ff-bfc8-147143fcd49a>
+    PackagePath: ""
+    objects:
+      - !<own> 6289c51e-4541-4a62-588d-0736abcb6f21
+- !<RenderMeshVisual/d604f189-f34d-4d12-5001-b555e9d431bd>
+  PrefabRemaps:
+    []
+  Name: Cube
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d2dcaa0c-e2f3-4a10-b3ef-fbe5ba24c46f
+  Mesh: !<reference> cc1bbcb2-d98e-414a-9979-5dc6fc6f74fb
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

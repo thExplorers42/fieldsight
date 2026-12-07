@@ -1,0 +1,80 @@
+- !<AssetImportMetadata/d352b265-4338-4dc6-a672-10318d385ad1>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 5e36138d-c149-4a1c-ba49-b8bae82c3be4
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 5e36138d-c149-4a1c-ba49-b8bae82c3be4
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 0816acb3-283f-4f26-a376-faf2ea280193
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/0816acb3-283f-4f26-a376-faf2ea280193>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: beac7dbe-5055-449c-8c09-1b5cdc2405a9
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    ambience: false
+    assumedEyeHeight: false
+    autoFocus: false
+    camera: false
+    placeOnGround: false
+    sfxArrival: false
+    sfxConfirm: false
+    sfxFinale: false
+    sfxMap: false
+    sfxMark: false
+    sfxOpen: false
+    sfxSummary: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - camera: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      autoFocus: true
+      placeOnGround: true
+      assumedEyeHeight: !<float> 150.000000
+      sfxOpen: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      sfxMark: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      sfxSummary: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      sfxConfirm: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      sfxArrival: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      sfxMap: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      sfxFinale: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      ambience: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject camera
+    - // @input bool autoFocus = true
+    - // @input bool placeOnGround = true
+    - // @input float assumedEyeHeight = 150
+    - // @input Asset.AudioTrackAsset sfxOpen
+    - // @input Asset.AudioTrackAsset sfxMark
+    - // @input Asset.AudioTrackAsset sfxSummary
+    - // @input Asset.AudioTrackAsset sfxConfirm
+    - // @input Asset.AudioTrackAsset sfxArrival
+    - // @input Asset.AudioTrackAsset sfxMap
+    - // @input Asset.AudioTrackAsset sfxFinale
+    - // @input Asset.AudioTrackAsset ambience

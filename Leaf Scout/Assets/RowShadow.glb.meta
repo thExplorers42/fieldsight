@@ -1,0 +1,133 @@
+- !<AssetImportMetadata/fea49581-122c-4bc7-97db-e2a1eece936d>
+  ImportedAssetIds:
+    .hidden/ContactShadow: !<reference> ed979449-3859-48d6-a854-b5abe66a04bc
+    26ba073d67b9d0dd: !<reference> a71bbe34-0327-4735-b599-0ce699c13f3c
+    26c09eb0668d7062: !<reference> e4ed5282-773a-47d8-9d69-24ad5cdb49ab
+    657c264db4d38ac9: !<reference> a40a9e32-37bc-4f1a-84ab-7278beb22e05
+    88ab437fd121cc69: !<reference> 2fcf9122-2558-469b-a92a-16bb5a29fd19
+    8d6f9fb069e2a13b: !<reference> 795106d1-e2da-43c1-8e39-46e296088b7c
+    Materials/ContactShadow: !<reference> affa6ec2-b261-426e-bfc2-aba9fb3381aa
+    Materials/ContactShadow|ContactShadow|GraphPassInfo: !<reference> fc981622-5552-45af-ba75-6107546e47f3
+    Meshes/SoilRow.001: !<reference> b26a33ba-247e-4389-a80b-5915dc788513
+    Scene: !<reference> 85230748-f7b7-4db3-8935-db5b7e352d13
+    Textures/contact_shadow: !<reference> a25ae3bd-02f1-4434-ac10-57bccab2d99e
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 85230748-f7b7-4db3-8935-db5b7e352d13
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 6b4f44ab-24a0-4c7b-a02f-b8a57c2e9164
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      png: Performance Compression
+    Overrides:
+      {}
+- !<SceneObject/2fcf9122-2558-469b-56d5-e944a5d602e6>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a40a9e32-37bc-4f1a-7b54-8d87414dd1fa
+  Components:
+    []
+- !<ObjectPrefabAssetData/6b4f44ab-24a0-4c7b-a02f-b8a57c2e9164>
+  Prototype: !<ObjectOwner/212b5bc5-4281-4f97-9c59-dc7b74c7227a>
+    PackagePath: ""
+    objects:
+      - !<own> a71bbe34-0327-4735-4a66-f319663ec0c3
+- !<SceneObject/795106d1-e2da-43c1-71c6-b91d69f77483>
+  PrefabRemaps:
+    []
+  Name: RowShadow
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -0.002000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e4ed5282-773a-47d8-6296-db52a324b654
+- !<SceneObject/a40a9e32-37bc-4f1a-7b54-8d87414dd1fa>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 795106d1-e2da-43c1-71c6-b91d69f77483
+  Components:
+    []
+- !<SceneObject/a71bbe34-0327-4735-4a66-f319663ec0c3>
+  PrefabRemaps:
+    []
+  Name: RowShadow
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2fcf9122-2558-469b-56d5-e944a5d602e6
+  Components:
+    []
+- !<RenderMeshVisual/e4ed5282-773a-47d8-6296-db52a324b654>
+  PrefabRemaps:
+    []
+  Name: SoilRow.001
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> affa6ec2-b261-426e-bfc2-aba9fb3381aa
+  Mesh: !<reference> b26a33ba-247e-4389-a80b-5915dc788513
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

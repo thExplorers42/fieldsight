@@ -1,0 +1,113 @@
+- !<AssetImportMetadata/5d409e01-05af-420d-9e42-1ec85e169ae3>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 64e6c280-fe37-4dc6-90b5-82983f450bbb
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 64e6c280-fe37-4dc6-90b5-82983f450bbb
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 619da931-d954-4879-a1f5-1c22f159a6bf
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/619da931-d954-4879-a1f5-1c22f159a6bf>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 5ebb76f1-291a-4f57-a98a-c8fbf07d8c3b
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    back: false
+    cancel: false
+    comparedLeafA: false
+    comparedLeafB: false
+    comparison: false
+    comparisonControls: false
+    confirm: false
+    confirmationControls: false
+    confirmationText: false
+    flag: false
+    observedA: false
+    observedB: false
+    plant: false
+    plantControls: false
+    record: false
+    reference: false
+    reviewA: false
+    reviewB: false
+    sampleA: false
+    sampleB: false
+    sampleLabel: false
+    simulation: false
+    status: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - sampleA: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sampleB: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      back: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      record: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      flag: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cancel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      confirm: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      plant: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      plantControls: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      comparison: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      confirmationControls: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      comparisonControls: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      comparedLeafA: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      comparedLeafB: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      observedA: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      observedB: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      reviewA: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      reviewB: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      simulation: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      reference: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      sampleLabel: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      confirmationText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      status: !<reference.Text> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject sampleA
+    - // @input SceneObject sampleB
+    - // @input SceneObject back
+    - // @input SceneObject record
+    - // @input SceneObject flag
+    - // @input SceneObject cancel
+    - // @input SceneObject confirm
+    - // @input SceneObject plant
+    - // @input SceneObject plantControls
+    - // @input SceneObject comparison
+    - // @input SceneObject confirmationControls
+    - // @input SceneObject comparisonControls
+    - // @input SceneObject comparedLeafA
+    - // @input SceneObject comparedLeafB
+    - // @input SceneObject observedA
+    - // @input SceneObject observedB
+    - // @input SceneObject reviewA
+    - // @input SceneObject reviewB
+    - // @input Component.Text simulation
+    - // @input Component.Text reference
+    - // @input Component.Text sampleLabel
+    - // @input Component.Text confirmationText
+    - // @input Component.Text status

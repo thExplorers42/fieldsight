@@ -1,0 +1,331 @@
+- !<AssetImportMetadata/74e027d4-2caa-4d1e-860a-b57204481f6e>
+  ImportedAssetIds:
+    .hidden/ChilliLeaf: !<reference> f88297e7-3c93-4f2d-a176-9c862e880651
+    26ba073d67b9d0dd: !<reference> 400dcc74-684a-4c4b-bb20-08caafdb062a
+    27dbe8951ce8551b: !<reference> 73d95eaa-1798-4160-a1a7-d87fd3f536aa
+    3a68bb187f7b7d2b: !<reference> aef1a02b-95ca-4dd1-8dff-a36f3e2eb756
+    4056e31a998a25f4: !<reference> bab5b10d-7c97-494d-8451-224eee947d71
+    5ccd052657570918: !<reference> 21e12013-37cc-4dcc-bf32-ade73801cac0
+    657c264db4d38ac9: !<reference> 8c82bc16-68e6-4534-91d9-49965ac4d7e8
+    88ab437fd121cc69: !<reference> a70c968a-027d-476e-8152-386a50b50923
+    96bf79e26ee0a4fd: !<reference> b8c9559c-8f1b-42d4-9fa3-fef97c244688
+    973162314ee36a56: !<reference> 4246bd1d-4525-4a64-9338-20dd225da2e3
+    9b8953a5cd6ca0a8: !<reference> f367917e-7d90-4557-b7f4-f72dc4f5f25f
+    Materials/ChilliLeaf: !<reference> 444cb3db-66dc-474f-8b7f-67edc4bbcbac
+    Materials/ChilliLeaf|ChilliLeaf|GraphPassInfo: !<reference> a9d26bc5-ae05-4392-af65-cef7941f27d5
+    Materials/ChilliStem: !<reference> 758e20bf-039b-4a3f-a9d1-74394a348d4b
+    Materials/ChilliStem|ChilliStem|GraphPassInfo: !<reference> b76d7268-036d-456d-8ef5-8ca68a1e0315
+    Meshes/ChilliA: !<reference> 5a03d2c3-a1f3-4d4d-a056-8e900161e666
+    Meshes/ChilliA1: !<reference> 3c2a21b3-1a88-4742-8a2a-31160358ba76
+    Meshes/ChilliA2: !<reference> 5d1028b6-830e-4e17-9997-5630ea5ecb07
+    Meshes/ChilliB: !<reference> 01365bc3-2bb1-42ec-81ff-b976dde26f04
+    Meshes/ChilliB1: !<reference> 0829e14a-72cd-468e-8ea6-f98d74dd36e4
+    Meshes/ChilliB2: !<reference> 26e8b66d-3172-4edd-a110-f86df8fc34a7
+    Meshes/ChilliC: !<reference> e937a473-ac0d-485a-be39-0e55d368540e
+    Meshes/ChilliC1: !<reference> 6f655fdf-34c5-436c-adb1-a1806071adc5
+    Meshes/ChilliC2: !<reference> 9c8eda37-632f-4485-8226-fccd8c7ac1e4
+    Scene: !<reference> 35017b6d-ef23-4358-82e6-963ebc2f0b90
+    Textures/Leaf001_1K-PNG_NormalGL: !<reference> 7f1ab53c-d6f9-4bd4-b667-bd35c39c5cef
+    Textures/leaf_row: !<reference> 159b2658-2c4c-40a1-a550-cc69948062a5
+    af849fbd59de6c05: !<reference> ac2dfd35-fba8-483d-b0a5-81c7f1a3f6f8
+    b0ac2800ebd77fa8: !<reference> 725806f8-484d-4526-b454-efb97be756ff
+    cc40d061c4c01219: !<reference> 350f8b70-99f5-45eb-9799-a4c70ffed0c0
+    d416b36f19c7d10f: !<reference> 40a9a948-b453-4b01-a5da-45e2cd9f7bd9
+    f47887cdff04da87: !<reference> 4b276707-38f1-419b-8a61-bf20705dc4c5
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 35017b6d-ef23-4358-82e6-963ebc2f0b90
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 4a923b6b-b181-4c8e-b878-33b9146960ba
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      png: Performance Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/21e12013-37cc-4dcc-40cd-5218c7fe353f>
+  PrefabRemaps:
+    []
+  Name: ChilliC
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 758e20bf-039b-4a3f-a9d1-74394a348d4b
+  Mesh: !<reference> e937a473-ac0d-485a-be39-0e55d368540e
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/350f8b70-99f5-45eb-6866-5b38f0012f3f>
+  PrefabRemaps:
+    []
+  Name: ChilliA
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 758e20bf-039b-4a3f-a9d1-74394a348d4b
+  Mesh: !<reference> 5a03d2c3-a1f3-4d4d-a056-8e900161e666
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/400dcc74-684a-4c4b-44df-f7355024f9d5>
+  PrefabRemaps:
+    []
+  Name: ChilliPlants
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a70c968a-027d-476e-7ead-c795af4af6dc
+  Components:
+    []
+- !<RenderMeshVisual/40a9a948-b453-4b01-5a25-ba1d32608426>
+  PrefabRemaps:
+    []
+  Name: ChilliC
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1bf11461-ed44-4726-a59b-f79634bb4500
+  Mesh: !<reference> 9c8eda37-632f-4485-8226-fccd8c7ac1e4
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/4246bd1d-4525-4a64-6cc7-df22dda25d1c>
+  PrefabRemaps:
+    []
+  Name: ChilliA
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 444cb3db-66dc-474f-8b7f-67edc4bbcbac
+  Mesh: !<reference> 3c2a21b3-1a88-4742-8a2a-31160358ba76
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/4a923b6b-b181-4c8e-b878-33b9146960ba>
+  Prototype: !<ObjectOwner/ce647c53-05ca-4d87-9aef-7bad66f28872>
+    PackagePath: ""
+    objects:
+      - !<own> 400dcc74-684a-4c4b-44df-f7355024f9d5
+- !<RenderMeshVisual/4b276707-38f1-419b-759e-40df8fa23b3a>
+  PrefabRemaps:
+    []
+  Name: ChilliA
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1bf11461-ed44-4726-a59b-f79634bb4500
+  Mesh: !<reference> 5d1028b6-830e-4e17-9997-5630ea5ecb07
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/725806f8-484d-4526-4bab-10468418a900>
+  PrefabRemaps:
+    []
+  Name: ChilliC
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 444cb3db-66dc-474f-8b7f-67edc4bbcbac
+  Mesh: !<reference> 6f655fdf-34c5-436c-adb1-a1806071adc5
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/73d95eaa-1798-4160-5e58-27802c0ac955>
+  PrefabRemaps:
+    []
+  Name: ChilliC
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.001338, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 21e12013-37cc-4dcc-40cd-5218c7fe353f
+    - !<own> 725806f8-484d-4526-4bab-10468418a900
+    - !<own> 40a9a948-b453-4b01-5a25-ba1d32608426
+- !<SceneObject/8c82bc16-68e6-4534-6e26-b669a53b2817>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f367917e-7d90-4557-480b-08d23b0a0da0
+    - !<own> bab5b10d-7c97-494d-7bae-ddb1116b828e
+    - !<own> 73d95eaa-1798-4160-5e58-27802c0ac955
+  Components:
+    []
+- !<SceneObject/a70c968a-027d-476e-7ead-c795af4af6dc>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8c82bc16-68e6-4534-6e26-b669a53b2817
+  Components:
+    []
+- !<RenderMeshVisual/ac2dfd35-fba8-483d-4f5a-7e380e5c0907>
+  PrefabRemaps:
+    []
+  Name: ChilliB
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 758e20bf-039b-4a3f-a9d1-74394a348d4b
+  Mesh: !<reference> 01365bc3-2bb1-42ec-81ff-b976dde26f04
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/b8c9559c-8f1b-42d4-605c-010683dbb977>
+  PrefabRemaps:
+    []
+  Name: ChilliB
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 444cb3db-66dc-474f-8b7f-67edc4bbcbac
+  Mesh: !<reference> 0829e14a-72cd-468e-8ea6-f98d74dd36e4
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/bab5b10d-7c97-494d-7bae-ddb1116b828e>
+  PrefabRemaps:
+    []
+  Name: ChilliB
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.001338, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ac2dfd35-fba8-483d-4f5a-7e380e5c0907
+    - !<own> b8c9559c-8f1b-42d4-605c-010683dbb977
+- !<SceneObject/f367917e-7d90-4557-480b-08d23b0a0da0>
+  PrefabRemaps:
+    []
+  Name: ChilliA
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.001338, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 350f8b70-99f5-45eb-6866-5b38f0012f3f
+    - !<own> 4246bd1d-4525-4a64-6cc7-df22dda25d1c
+    - !<own> 4b276707-38f1-419b-759e-40df8fa23b3a

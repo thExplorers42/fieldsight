@@ -1,0 +1,153 @@
+- !<AssetImportMetadata/ec27df2c-2ed7-4d92-8df2-d5ecf3d61ed6>
+  ImportedAssetIds:
+    .hidden/Material 1: !<reference> 3c37210d-ff65-40a5-8b81-9f7fef3b9b21
+    0d1db8b71e324105: !<reference> 83a65c14-b84c-435d-b2e5-93642447c443
+    26ba073d67b9d0dd: !<reference> 9df6ee1f-8cad-40a6-aa66-17f54c557f9f
+    8451215ebd9a56a5: !<reference> e5b62d00-1cb8-428c-835c-fd6b4293f6c5
+    88ab437fd121cc69: !<reference> b45f4e37-6c68-40c5-ad62-8714c4da1e5e
+    8c2c6f3cf8d060fd: !<reference> b4719f3c-a1c6-436c-b204-4df52437e719
+    Materials/Material 1: !<reference> 8620b334-7ec8-401b-b4d1-dd0d63ddd671
+    Materials/Material 1|Material 1|GraphPassInfo: !<reference> 2783a87c-eabc-4430-92d8-b7f34440baf2
+    Materials/Material 2: !<reference> 8796c0c0-5026-4dd3-9d3b-31378f6780b5
+    Materials/Material 2|Material 2|GraphPassInfo: !<reference> 20dee761-8aaa-4e57-a2dd-58703b22bd2e
+    Meshes/Mesh 1: !<reference> f708dd21-4a59-4c63-80f0-379540123c39
+    Meshes/Mesh 2: !<reference> dfbd6524-c06a-455d-8ce5-57f3f0d231a4
+    Scene: !<reference> 237b2c8d-bea4-43d2-ba05-2c616ac7fb18
+    c392c7e4fbe3f4b3: !<reference> ad499fa0-8414-4e1e-89f1-0d866729f95c
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 237b2c8d-bea4-43d2-ba05-2c616ac7fb18
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 5836d0c8-88ee-47a0-841d-92f00bf90bf7
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<ObjectPrefabAssetData/5836d0c8-88ee-47a0-841d-92f00bf90bf7>
+  Prototype: !<ObjectOwner/ec092eb5-48e9-44cc-9168-43d65a2d016b>
+    PackagePath: ""
+    objects:
+      - !<own> 9df6ee1f-8cad-40a6-5599-e80ab3aa8060
+- !<RenderMeshVisual/83a65c14-b84c-435d-4d1a-6c9bdbb83bbc>
+  PrefabRemaps:
+    []
+  Name: ""
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8620b334-7ec8-401b-b4d1-dd0d63ddd671
+  Mesh: !<reference> f708dd21-4a59-4c63-80f0-379540123c39
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/9df6ee1f-8cad-40a6-5599-e80ab3aa8060>
+  PrefabRemaps:
+    []
+  Name: StakeHealthy
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b45f4e37-6c68-40c5-529d-78eb3b25e1a1
+  Components:
+    []
+- !<RenderMeshVisual/ad499fa0-8414-4e1e-760e-f27998d606a3>
+  PrefabRemaps:
+    []
+  Name: ""
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8796c0c0-5026-4dd3-9d3b-31378f6780b5
+  Mesh: !<reference> dfbd6524-c06a-455d-8ce5-57f3f0d231a4
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/b45f4e37-6c68-40c5-529d-78eb3b25e1a1>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b4719f3c-a1c6-436c-4dfb-b20adbc818e6
+  Components:
+    []
+- !<SceneObject/b4719f3c-a1c6-436c-4dfb-b20adbc818e6>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e5b62d00-1cb8-428c-7ca3-0294bd6c093a
+  Components:
+    []
+- !<SceneObject/e5b62d00-1cb8-428c-7ca3-0294bd6c093a>
+  PrefabRemaps:
+    []
+  Name: StakeHealthy
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 83a65c14-b84c-435d-4d1a-6c9bdbb83bbc
+    - !<own> ad499fa0-8414-4e1e-760e-f27998d606a3
