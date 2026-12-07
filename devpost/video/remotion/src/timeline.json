@@ -1,0 +1,403 @@
+{
+ "fps": 30,
+ "total": 137.5,
+ "scenes": [
+  {
+   "type": "illus",
+   "src": "dawn1.png",
+   "start": 0.0,
+   "end": 8.6,
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "origin": "30% 45%",
+   "note": "Row 3 \u00b7 6:04 am"
+  },
+  {
+   "type": "illus",
+   "src": "dawn2.png",
+   "start": 8.6,
+   "end": 16.0,
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "origin": "45% 50%",
+   "note": "\u201csome yellowing\u201d \u2026 which plant?"
+  },
+  {
+   "type": "clip",
+   "src": "clips/c01.mp4",
+   "start": 16.0,
+   "end": 26.0,
+   "chapter": null,
+   "note": null,
+   "title": true
+  },
+  {
+   "type": "clip",
+   "src": "clips/c02.mp4",
+   "start": 26.0,
+   "end": 30.6,
+   "chapter": "Walk",
+   "note": "Pinch a plant: a card opens beside the leaf",
+   "title": false
+  },
+  {
+   "type": "clip",
+   "src": "clips/c03.mp4",
+   "start": 30.6,
+   "end": 41.0,
+   "chapter": "Walk",
+   "note": "Plant 2 \u00b7 leaf spot? It shows how sure. My call.",
+   "title": false
+  },
+  {
+   "type": "clip",
+   "src": "clips/c04.mp4",
+   "start": 41.0,
+   "end": 46.2,
+   "chapter": "Mark",
+   "note": "\u25b2 Spots: a triangle, a stake on the stem",
+   "title": false
+  },
+  {
+   "type": "clip",
+   "src": "clips/c05.mp4",
+   "start": 46.2,
+   "end": 50.1,
+   "chapter": "Mark",
+   "note": "Plant 4 \u2026",
+   "title": false
+  },
+  {
+   "type": "clip",
+   "src": "clips/c06.mp4",
+   "start": 50.1,
+   "end": 55.9,
+   "chapter": "Mark",
+   "note": "\u25a0 Yellowing: shape and word, never colour alone",
+   "title": false
+  },
+  {
+   "type": "clip",
+   "src": "clips/c07.mp4",
+   "start": 55.9,
+   "end": 61.9,
+   "chapter": "Mark",
+   "note": "Look back: the trouble shows itself",
+   "title": false
+  },
+  {
+   "type": "clip",
+   "src": "clips/c08.mp4",
+   "start": 61.9,
+   "end": 67.9,
+   "chapter": "Map",
+   "note": "Row summary",
+   "title": false
+  },
+  {
+   "type": "clip",
+   "src": "clips/c09.mp4",
+   "start": 67.9,
+   "end": 72.7,
+   "chapter": "Map",
+   "note": "Flagged plants glow",
+   "title": false
+  },
+  {
+   "type": "clip",
+   "src": "clips/c10.mp4",
+   "start": 72.7,
+   "end": 80.9,
+   "chapter": "Map",
+   "note": "Section 2 is dry \u2192 water there",
+   "title": false
+  },
+  {
+   "type": "clip",
+   "src": "clips/c11.mp4",
+   "start": 80.9,
+   "end": 88.5,
+   "chapter": "Map",
+   "note": "Nitrogen? \u2192 a soil test, not a guess",
+   "title": false
+  },
+  {
+   "type": "clip",
+   "src": "clips/c12.mp4",
+   "start": 88.5,
+   "end": 97.1,
+   "chapter": "Plan",
+   "note": "Leave the row with a plan",
+   "title": false
+  },
+  {
+   "type": "clip",
+   "src": "clips/c13.mp4",
+   "start": 97.1,
+   "end": 103.7,
+   "chapter": "Plan",
+   "note": "Water here \u00b7 Re-check \u00b7 Soil test",
+   "title": false
+  },
+  {
+   "type": "illus",
+   "src": "dawn1.png",
+   "start": 103.7,
+   "end": 114.7,
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "origin": "60% 30%",
+   "note": "Tomorrow, 6:00 \u2192 start at plant 4",
+   "endTitle": true
+  },
+  {
+   "type": "clad",
+   "start": 114.7,
+   "end": 118.9,
+   "idx": 0
+  },
+  {
+   "type": "clad",
+   "start": 118.9,
+   "end": 122.9,
+   "idx": 1
+  },
+  {
+   "type": "clad",
+   "start": 122.9,
+   "end": 126.9,
+   "idx": 2
+  },
+  {
+   "type": "clad",
+   "start": 126.9,
+   "end": 131.5,
+   "idx": 3
+  },
+  {
+   "type": "credits",
+   "start": 131.5,
+   "end": 137.5
+  }
+ ],
+ "vo": [
+  {
+   "id": "h1",
+   "at": 1.0,
+   "end": 2.835
+  },
+  {
+   "id": "h2",
+   "at": 3.4,
+   "end": 7.19
+  },
+  {
+   "id": "h3",
+   "at": 8.9,
+   "end": 15.295
+  },
+  {
+   "id": "i1",
+   "at": 17.0,
+   "end": 20.425
+  },
+  {
+   "id": "w1",
+   "at": 26.9,
+   "end": 30.78
+  },
+  {
+   "id": "w2",
+   "at": 31.5,
+   "end": 39.195
+  },
+  {
+   "id": "m1",
+   "at": 41.7,
+   "end": 46.29
+  },
+  {
+   "id": "m2",
+   "at": 46.6,
+   "end": 52.82
+  },
+  {
+   "id": "m3",
+   "at": 56.9,
+   "end": 60.125
+  },
+  {
+   "id": "p1",
+   "at": 62.8,
+   "end": 67.405
+  },
+  {
+   "id": "p2",
+   "at": 73.5,
+   "end": 79.335
+  },
+  {
+   "id": "p3",
+   "at": 81.5,
+   "end": 87.93
+  },
+  {
+   "id": "l1",
+   "at": 89.4,
+   "end": 97.31
+  },
+  {
+   "id": "e1",
+   "at": 104.5,
+   "end": 109.215
+  },
+  {
+   "id": "e2",
+   "at": 110.3,
+   "end": 113.935
+  },
+  {
+   "id": "c1",
+   "at": 115.3,
+   "end": 123.745
+  },
+  {
+   "id": "c2",
+   "at": 127.0,
+   "end": 129.99
+  }
+ ],
+ "sfx": [
+  {
+   "file": "ambience_field.mp3",
+   "at": 0.0,
+   "gain": 0.35
+  },
+  {
+   "file": "arrival.wav",
+   "at": 16.2,
+   "gain": 0.5
+  },
+  {
+   "file": "leaf_open.wav",
+   "at": 30.75,
+   "gain": 0.45
+  },
+  {
+   "file": "leaf_mark.wav",
+   "at": 41.5,
+   "gain": 0.5
+  },
+  {
+   "file": "leaf_mark.wav",
+   "at": 50.6,
+   "gain": 0.5
+  },
+  {
+   "file": "row_summary.wav",
+   "at": 62.1,
+   "gain": 0.5
+  },
+  {
+   "file": "map_open.wav",
+   "at": 72.85,
+   "gain": 0.45
+  },
+  {
+   "file": "soft_confirm.wav",
+   "at": 88.7,
+   "gain": 0.45
+  },
+  {
+   "file": "finale.wav",
+   "at": 109.1,
+   "gain": 0.35
+  }
+ ],
+ "clips": [
+  {
+   "id": "c01",
+   "src": "rec-01-arrival.mp4",
+   "rate": 0.9,
+   "dur": 10.0
+  },
+  {
+   "id": "c02",
+   "src": "rec-02-plant1-prompt.mp4",
+   "rate": 0.8,
+   "dur": 4.6
+  },
+  {
+   "id": "c03",
+   "src": "rec-03-p2-card.mp4",
+   "rate": 0.72,
+   "dur": 10.4
+  },
+  {
+   "id": "c04",
+   "src": "rec-04-p2-mark.mp4",
+   "rate": 0.8,
+   "dur": 5.2
+  },
+  {
+   "id": "c05",
+   "src": "rec-05-p4-card.mp4",
+   "rate": 0.9,
+   "dur": 3.9
+  },
+  {
+   "id": "c06",
+   "src": "rec-06-p4-mark.mp4",
+   "rate": 0.75,
+   "dur": 5.8
+  },
+  {
+   "id": "c07",
+   "src": "rec-07-trail-lookback.mp4",
+   "rate": 0.72,
+   "dur": 6.0
+  },
+  {
+   "id": "c08",
+   "src": "rec-08-summary.mp4",
+   "rate": 0.85,
+   "dur": 6.0
+  },
+  {
+   "id": "c09",
+   "src": "rec-09-hotspots.mp4",
+   "rate": 0.85,
+   "dur": 4.8
+  },
+  {
+   "id": "c10",
+   "src": "rec-10-map-water.mp4",
+   "rate": 0.75,
+   "dur": 8.2
+  },
+  {
+   "id": "c11",
+   "src": "rec-11-map-nutrient.mp4",
+   "rate": 0.66,
+   "dur": 7.6
+  },
+  {
+   "id": "c12",
+   "src": "rec-12-plan-finale.mp4",
+   "rate": 0.75,
+   "dur": 8.6
+  },
+  {
+   "id": "c13",
+   "src": "rec-13-plan-walk.mp4",
+   "rate": 0.62,
+   "dur": 6.6
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{"voice_id": "nPczCjzI2devNBz1zQrb", "voice_name": "Brian (ElevenLabs premade)", "model": "eleven_multilingual_v2",
+ "settings": {"stability":0.55,"similarity_boost":0.8,"style":0.15,"use_speaker_boost":true,"speed":0.9}, "seed": 23,
+ "lines": [
+ ["h1","Six in the morning. Row three.",0.8],
+ ["h2","Five plants, and yesterday's note just says: some yellowing.",0.9],
+ ["h3","Which plant? Which leaf? By the time I find it again, the cool part of the day is gone.",1.0],
+ ["i1","What if the row could remember for me, right where it grows?",1.2],
+ ["w1","I walk the row. I pinch a plant, and a card opens beside the leaf.",0.8],
+ ["w2","Plant two. A suggestion: leaf spot, maybe. It shows how sure it is, and it leaves the call to me.",1.0],
+ ["m1","So I mark what I see. Spots get a triangle, and a stake on the stem.",0.8],
+ ["m2","Plant four: yellowing gets a square. Shape and word, never colour alone.",0.8],
+ ["m3","When I look back, the row shows me where the trouble is.",1.0],
+ ["p1","At the end of the row, a short summary. The plants I flagged are glowing.",0.8],
+ ["p2","Then the bed itself becomes the map. Section two is dry, so that's where the water goes.",0.8],
+ ["p3","A possible nitrogen pattern near plant four? That's a question for a soil test, not a guess.",1.0],
+ ["l1","I leave with a plan, and the plan stays in the row. Water here. Re-check there. A soil test by plant four.",1.2],
+ ["e1","Tomorrow at six, I won't be hunting for yesterday's note. The row will tell me where to start.",1.0],
+ ["e2","Fieldsight. Your field, read at a glance.",1.2],
+ ["c1","We built it with Lens Studio's AI tools: a design brief, a scene built through M C P, and tests that walk the row for us.",0.6],
+ ["c2","Twelve of twelve checks, three runs in a row.",0.3]
+ ]}

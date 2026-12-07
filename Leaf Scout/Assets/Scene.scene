@@ -1212,6 +1212,27 @@
   BlendNormals: false
   BlendShapes:
     {}
+- !<SceneObject/0ad76f4b-6fce-4974-861c-6ac5059331b3>
+  PrefabRemaps:
+    - 0ad76f4b-6fce-4974-861c-6ac5059331b3: 6289c51e-4541-4a62-588d-0736abcb6f21
+    - 4714fa3e-b277-48cf-b989-a4dcc8e6497e: 9d2d14f3-e236-44e2-4457-2415fc50aa98
+    - 6ca0bd28-27fb-44f1-9f92-63c08b2d33d4: 8355cc06-ccfd-43e3-7463-ea2a9b862651
+    - 75caf3e0-c614-4892-ba8a-b3e02a91c68d: a413d4b2-0a77-4182-4fcc-e6dbdb2a4b75
+    - 760af2a4-598b-41ad-a34d-591154b958de: d604f189-f34d-4d12-5001-b555e9d431bd
+    - c02c4460-9453-4b85-ae04-f7796355882c: 3d87b338-2ed2-4c41-5e7f-6f7a84ea8e35
+    - cde870de-3ca6-4c21-8958-2a866ffc6e93: c21e3dd1-2baa-4f4d-6b56-bf45d3509a15
+  Name: RaisedBed
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 30.000000, y: 0.000000, z: -75.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 6ca0bd28-27fb-44f1-9f92-63c08b2d33d4
+  Components:
+    []
 - !<Text/0b2f7cef-c680-4781-9ad2-1dddd9ea0029>
   PrefabRemaps:
     []
@@ -1426,9 +1447,9 @@
   Enabled: true
   Layers: 1
   LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: -8.000000, z: -0.500000}
+    Position: {x: 0.000000, y: -9.000000, z: -0.500000}
     Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Scale: {x: 100.000000, y: 139.000000, z: 100.000000}
+    Scale: {x: 100.000000, y: 145.000000, z: 100.000000}
     HasSegmentScaleCompensation: false
   Children:
     - !<own> 388d1813-ead7-4445-9486-d00544f6904d
@@ -4333,7 +4354,6 @@
     - !<own> fd389b90-f2bb-46b6-89c9-0b3d1c37ef3e
     - !<own> 33d0d02d-cdeb-4a99-aa1a-5010c0f08ad7
     - !<own> bbcdbbb6-8ffb-44ca-8474-87e27b3966d5
-    - !<own> 639610bb-41cd-47d0-a57f-fb6214b66f83
     - !<own> b5d1aed7-7770-44e0-9d59-0ed6770ee1b9
     - !<own> 6531be89-2fa2-4bd9-a041-e7ddced30a15
     - !<own> 3ae56fce-eef7-459c-a5e4-ed5b2050ecec
@@ -4344,6 +4364,7 @@
     - !<own> b4c05ac1-a81e-4891-8d8e-9c82b8de58e1
     - !<own> 29d8e57f-b4d9-453f-990e-2efcc68cab77
     - !<own> e9f2efa7-c605-490f-a1fa-0beaa2d39655
+    - !<own> 0ad76f4b-6fce-4974-861c-6ac5059331b3
   Components:
     - !<own> 11da0117-2b46-4a72-9b51-a5e3c90b8ffb
 - !<RenderMeshVisual/2b0b61b9-f3e6-47cd-bf12-e44c4f39fcf9>
@@ -7126,21 +7147,6 @@
   BlendNormals: false
   BlendShapes:
     {}
-- !<SceneObject/40c8e504-d9e0-4ebf-8ce5-ef3f53c85e51>
-  PrefabRemaps:
-    []
-  Name: Scene
-  Enabled: true
-  Layers: 1
-  LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    HasSegmentScaleCompensation: false
-  Children:
-    - !<own> 6e1bc2ce-4e05-4117-b48d-9092a2df49f7
-  Components:
-    []
 - !<RenderMeshVisual/40d45e40-8305-4ea5-8cf3-5fb230371b6c>
   PrefabRemaps:
     []
@@ -7677,6 +7683,21 @@
     HasSegmentScaleCompensation: false
   Children:
     - !<own> 8fe2a532-9bf3-4cde-b598-04ce5470718d
+  Components:
+    []
+- !<SceneObject/4714fa3e-b277-48cf-b989-a4dcc8e6497e>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c02c4460-9453-4b85-ae04-f7796355882c
   Components:
     []
 - !<SceneObject/47252b68-dfd9-4fff-847e-41b161f4ad66>
@@ -8275,26 +8296,6 @@
     CapitalizationOverride: None
   DepthTest: true
   TwoSided: false
-- !<RenderMeshVisual/5001ce3a-53e1-44a1-9533-1f437bf2a19a>
-  PrefabRemaps:
-    []
-  Name: SoilRow
-  Enabled: true
-  RenderOrder: 0
-  StretchMode: Stretch
-  VerticalAlignment: Center
-  HorizontalAlignment: Center
-  MeshShadowMode: None
-  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
-  ShadowDensity: 1.000000
-  Materials:
-    - !<reference> fe754aa4-8a8e-4b94-9f7e-1ce3466552da
-  Mesh: !<reference> 9c5b3e1d-0d9b-4ead-95a0-7f0115fb6dc3
-  Skin: !<reference> 00000000-0000-0000-0000-000000000000
-  BlendShapesEnabled: true
-  BlendNormals: false
-  BlendShapes:
-    {}
 - !<Text/5010eb8a-0df9-4427-a661-1d0ededc1af5>
   PrefabRemaps:
     []
@@ -10263,26 +10264,6 @@
   BlendNormals: false
   BlendShapes:
     {}
-- !<SceneObject/639610bb-41cd-47d0-a57f-fb6214b66f83>
-  PrefabRemaps:
-    - 40c8e504-d9e0-4ebf-8ce5-ef3f53c85e51: b739495f-bcce-44f4-628e-90c2e05ce69f
-    - 5001ce3a-53e1-44a1-9533-1f437bf2a19a: 737f8586-c4b3-4aff-7123-7ce76c17a232
-    - 639610bb-41cd-47d0-a57f-fb6214b66f83: f829277e-af26-40c1-6a05-99c149bb7ce8
-    - 6e1bc2ce-4e05-4117-b48d-9092a2df49f7: 158fff8d-9d51-4753-5885-e402d0938831
-    - 78421ba0-ccc9-4d34-98b4-4c4e3d0eaca9: b1b929df-256f-42ec-7bd4-2e98410ebc6a
-    - e5928e09-148b-4967-a4a8-8fd9948fed69: 521cb8e6-5499-451e-535e-39e04a39ee2f
-  Name: SoilRow
-  Enabled: true
-  Layers: 1
-  LocalTransform: !<TransformEntity>
-    Position: {x: 30.000000, y: 0.000000, z: -75.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
-    HasSegmentScaleCompensation: false
-  Children:
-    - !<own> e5928e09-148b-4967-a4a8-8fd9948fed69
-  Components:
-    []
 - !<SceneObject/6399316a-ae5c-47fa-a92b-ac45656a62b9>
   PrefabRemaps:
     []
@@ -10582,8 +10563,8 @@
   Enabled: true
   Layers: 1
   LocalTransform: !<TransformEntity>
-    Position: {x: 34.000000, y: 0.000000, z: -28.000000}
-    Rotation: {x: 0.000000, y: 35.000000, z: 0.000000}
+    Position: {x: -38.000000, y: 0.000000, z: -58.000000}
+    Rotation: {x: 0.000000, y: 20.000000, z: 0.000000}
     Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
     HasSegmentScaleCompensation: false
   Children:
@@ -11275,6 +11256,21 @@
   Components:
     - !<own> 8b47b7e0-5df0-46f4-adf1-5a03305cbf95
     - !<own> 214ab1db-0bc1-46ea-b0ad-612d1a04c99e
+- !<SceneObject/6ca0bd28-27fb-44f1-9f92-63c08b2d33d4>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4714fa3e-b277-48cf-b989-a4dcc8e6497e
+  Components:
+    []
 - !<SceneObject/6cb5291d-e634-47e6-bc79-de919b1d3a03>
   PrefabRemaps:
     []
@@ -11375,22 +11371,6 @@
     - !<own> 4c195c04-c397-454e-bd08-3485f37d84fe
   Components:
     []
-- !<SceneObject/6e1bc2ce-4e05-4117-b48d-9092a2df49f7>
-  PrefabRemaps:
-    []
-  Name: SoilRow
-  Enabled: true
-  Layers: 1
-  LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    HasSegmentScaleCompensation: false
-  Children:
-    []
-  Components:
-    - !<own> 78421ba0-ccc9-4d34-98b4-4c4e3d0eaca9
-    - !<own> 5001ce3a-53e1-44a1-9533-1f437bf2a19a
 - !<RenderMeshVisual/6e28dbf6-5742-4aba-b448-79576b303c57>
   PrefabRemaps:
     []
@@ -12032,6 +12012,26 @@
     []
   Components:
     []
+- !<RenderMeshVisual/75caf3e0-c614-4892-ba8a-b3e02a91c68d>
+  PrefabRemaps:
+    []
+  Name: Cube
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> eb2efaf2-5169-4985-9ce5-636cc071e026
+  Mesh: !<reference> d9bd7b3e-0e14-4b23-9d67-0b5059d2a46c
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/75d19380-75ff-43a0-8ff6-188df2fa77e9>
   PrefabRemaps:
     []
@@ -12062,6 +12062,26 @@
     - !<own> 241be3d8-6f45-47d7-8b71-53778e375dc2
   Components:
     []
+- !<RenderMeshVisual/760af2a4-598b-41ad-a34d-591154b958de>
+  PrefabRemaps:
+    []
+  Name: Cube
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d2dcaa0c-e2f3-4a10-b3ef-fbe5ba24c46f
+  Mesh: !<reference> cc1bbcb2-d98e-414a-9979-5dc6fc6f74fb
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/76104788-bb87-4eee-869b-cd627ba94d6b>
   PrefabRemaps:
     []
@@ -12299,26 +12319,6 @@
     - !<own> 59889786-757c-4078-a01a-07e136af3f83
   Components:
     []
-- !<RenderMeshVisual/78421ba0-ccc9-4d34-98b4-4c4e3d0eaca9>
-  PrefabRemaps:
-    []
-  Name: SoilRow
-  Enabled: true
-  RenderOrder: 0
-  StretchMode: Stretch
-  VerticalAlignment: Center
-  HorizontalAlignment: Center
-  MeshShadowMode: None
-  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
-  ShadowDensity: 1.000000
-  Materials:
-    - !<reference> 7133c41b-8338-4914-92d3-d52a2f668487
-  Mesh: !<reference> 64d6fb90-94e9-4c74-902c-fbe11bb01d77
-  Skin: !<reference> 00000000-0000-0000-0000-000000000000
-  BlendShapesEnabled: true
-  BlendNormals: false
-  BlendShapes:
-    {}
 - !<RenderMeshVisual/7850fa14-b172-4cda-8e3c-291b6fbbd6d8>
   PrefabRemaps:
     []
@@ -19103,6 +19103,23 @@
     - !<own> b7e3f406-fa9f-4183-923a-73df81c159b2
   Components:
     []
+- !<SceneObject/c02c4460-9453-4b85-ae04-f7796355882c>
+  PrefabRemaps:
+    []
+  Name: RaisedBed
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> cde870de-3ca6-4c21-8958-2a866ffc6e93
+    - !<own> 760af2a4-598b-41ad-a34d-591154b958de
+    - !<own> 75caf3e0-c614-4892-ba8a-b3e02a91c68d
 - !<RenderMeshVisual/c0806169-8575-4844-aab3-16f84bc79808>
   PrefabRemaps:
     []
@@ -20200,6 +20217,26 @@
   Materials:
     - !<reference> 154b07c5-ae29-49de-9f2b-e1f7a28ae0b8
   Mesh: !<reference> 797a5d7a-bfd5-413d-9ba5-dd2ed874a3cc
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/cde870de-3ca6-4c21-8958-2a866ffc6e93>
+  PrefabRemaps:
+    []
+  Name: Cube
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e990bb64-631b-4089-9b1c-64d5f79b1ffe
+  Mesh: !<reference> a8cfe8e1-3d95-44f1-a3d2-b2081ec585de
   Skin: !<reference> 00000000-0000-0000-0000-000000000000
   BlendShapesEnabled: true
   BlendNormals: false
@@ -22254,21 +22291,6 @@
     InvertRotation: false
   SurfaceOptions: !<SurfaceOptions>
     EnhanceWithNativeAR: false
-- !<SceneObject/e5928e09-148b-4967-a4a8-8fd9948fed69>
-  PrefabRemaps:
-    []
-  Name: Scenes
-  Enabled: true
-  Layers: 1
-  LocalTransform: !<TransformEntity>
-    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    HasSegmentScaleCompensation: false
-  Children:
-    - !<own> 40c8e504-d9e0-4ebf-8ce5-ef3f53c85e51
-  Components:
-    []
 - !<SceneObject/e5b629d3-68f9-4823-8ab4-a4e13104dc72>
   PrefabRemaps:
     []

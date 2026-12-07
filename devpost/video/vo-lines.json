@@ -1,23 +1,134 @@
 [
-  {"id": "s01",  "start_s": 1.0,   "end_s": 6.0,   "text": "Row three. Five plants. Two of them need me back."},
-  {"id": "s02a", "start_s": 7.2,   "end_s": 10.8,  "text": "A note says, \"some yellowing.\" Which plant?"},
-  {"id": "s02b", "start_s": 11.2,  "end_s": 16.8,  "text": "This is a simulated scene in Lens Studio Preview, with synthetic plants."},
-  {"id": "s03a", "start_s": 17.3,  "end_s": 22.0,  "text": "Walk up, pinch. The card opens beside the leaf, never over it."},
-  {"id": "s03b", "start_s": 22.4,  "end_s": 30.7,  "text": "Simulated AI suggestion: leaf spot, seventy-two percent confidence. Confirm with an extension officer. The call is mine."},
-  {"id": "s04a", "start_s": 31.3,  "end_s": 36.6,  "text": "Spots: a triangle, a tape, a stake on that stem."},
-  {"id": "s04b", "start_s": 37.6,  "end_s": 42.0,  "text": "Yellowing: a square. Shape and word, never colour alone."},
-  {"id": "s04c", "start_s": 42.6,  "end_s": 45.9,  "text": "The plants I flag start to glow."},
-  {"id": "s05",  "start_s": 47.0,  "end_s": 55.0,  "text": "Marked the wrong plant? Pinch again. Change it, or clear it. Nothing is lost."},
-  {"id": "s06a", "start_s": 58.4,  "end_s": 65.4,  "text": "At the row end, the summary opens where I'm standing. Five checked, two flagged."},
-  {"id": "s06b", "start_s": 66.4,  "end_s": 71.0,  "text": "Look back, and I can see exactly where to go."},
-  {"id": "s07",  "start_s": 72.8,  "end_s": 81.0,  "text": "I can hand this to an expert. It's a simulation: nothing is sent, no photos leave."},
-  {"id": "s08a", "start_s": 84.4,  "end_s": 90.2,  "text": "LEAF tests pinch the same buttons, built with CLAD through the Lens Studio MCP."},
-  {"id": "s08b", "start_s": 90.8,  "end_s": 95.8,  "text": "One test is built to fail, so the passes mean something."},
-  {"id": "s09a", "start_s": 96.6,  "end_s": 101.8, "text": "Then the bed. Water map, sample values, not measured."},
-  {"id": "s09b", "start_s": 102.4, "end_s": 108.0, "text": "Section two is dry: water there. The drip line glows."},
-  {"id": "s09c", "start_s": 110.4, "end_s": 117.8, "text": "Possible nitrogen pattern near plant four: get a soil test. Never an amount."},
-  {"id": "s10a", "start_s": 119.0, "end_s": 124.0, "text": "Every plant, suggestion and value here is simulated."},
-  {"id": "s10b", "start_s": 125.0, "end_s": 129.0, "text": "So I leave the plan in the row."},
-  {"id": "s11a", "start_s": 134.2, "end_s": 141.2, "text": "Row three, scouted. Water here. Re-check. Soil test. Right where they are."},
-  {"id": "s11b", "start_s": 142.6, "end_s": 147.0, "text": "Leaf Scout. Mark it where it is."}
+ {
+  "id": "s01",
+  "start_s": 0.9,
+  "end_s": 6.3,
+  "text": "Row three. Five plants. Two of them need me back."
+ },
+ {
+  "id": "s02a",
+  "start_s": 7.2,
+  "end_s": 11.3,
+  "text": "A note says, \"some yellowing.\" Which plant?"
+ },
+ {
+  "id": "s02b",
+  "start_s": 11.6,
+  "end_s": 17.0,
+  "text": "This is a simulated scene in Lens Studio Preview, with synthetic plants."
+ },
+ {
+  "id": "s03a",
+  "start_s": 17.4,
+  "end_s": 22.0,
+  "text": "Walk up, pinch. The card opens beside the leaf."
+ },
+ {
+  "id": "s03b",
+  "start_s": 22.4,
+  "end_s": 31.0,
+  "text": "Simulated AI suggestion: leaf spot, seventy-two percent confidence. Confirm with extension officer."
+ },
+ {
+  "id": "s04a",
+  "start_s": 31.2,
+  "end_s": 36.8,
+  "text": "Spots: a triangle, a tape, a stake on that stem."
+ },
+ {
+  "id": "s04b",
+  "start_s": 37.4,
+  "end_s": 42.8,
+  "text": "Yellowing: a square. Shape and word, never colour alone."
+ },
+ {
+  "id": "s04c",
+  "start_s": 43.3,
+  "end_s": 46.2,
+  "text": "The plants I flag start to glow."
+ },
+ {
+  "id": "s05",
+  "start_s": 47.0,
+  "end_s": 54.8,
+  "text": "Marked the wrong plant? Pinch again. Change it, or clear it. Nothing is lost."
+ },
+ {
+  "id": "s05b",
+  "start_s": 55.4,
+  "end_s": 57.8,
+  "text": "It's always my call."
+ },
+ {
+  "id": "s06a",
+  "start_s": 58.4,
+  "end_s": 65.6,
+  "text": "At the row end, the summary opens where I'm standing. Five checked, two flagged."
+ },
+ {
+  "id": "s06b",
+  "start_s": 66.6,
+  "end_s": 71.2,
+  "text": "Look back, and I can see exactly where to go."
+ },
+ {
+  "id": "s07",
+  "start_s": 72.8,
+  "end_s": 80.6,
+  "text": "I can hand this to an expert. It's a simulation: nothing is sent, no photos leave."
+ },
+ {
+  "id": "s08a",
+  "start_s": 84.2,
+  "end_s": 91.3,
+  "text": "Built with CLAD and the Lens Studio MCP. LEAF pinches the same buttons."
+ },
+ {
+  "id": "s08b",
+  "start_s": 91.6,
+  "end_s": 96.7,
+  "text": "One test is built to fail, so the passes mean something."
+ },
+ {
+  "id": "s09a",
+  "start_s": 97.0,
+  "end_s": 104.0,
+  "text": "Then the bed. Water map, sample values, not measured."
+ },
+ {
+  "id": "s09b",
+  "start_s": 104.4,
+  "end_s": 110.0,
+  "text": "Section two is dry: water there. The drip line glows."
+ },
+ {
+  "id": "s09c",
+  "start_s": 110.8,
+  "end_s": 117.8,
+  "text": "Possible nitrogen pattern near plant four: get a soil test. Never an amount."
+ },
+ {
+  "id": "s10a",
+  "start_s": 119.0,
+  "end_s": 124.0,
+  "text": "Every plant, suggestion and value here is simulated."
+ },
+ {
+  "id": "s10b",
+  "start_s": 125.0,
+  "end_s": 128.0,
+  "text": "So I leave the plan in the row."
+ },
+ {
+  "id": "s11a",
+  "start_s": 134.2,
+  "end_s": 142.6,
+  "text": "Row three, scouted. Water here. Re-check. Soil test. Right where they are."
+ },
+ {
+  "id": "s11b",
+  "start_s": 143.4,
+  "end_s": 148.4,
+  "text": "Leaf Scout. Mark it where it is."
+ }
 ]

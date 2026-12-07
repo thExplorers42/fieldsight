@@ -1,0 +1,98 @@
+{
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.55,
+  "similarity_boost": 0.8,
+  "style": 0.15,
+  "use_speaker_boost": true,
+  "speed": 0.9
+ },
+ "lines": {
+  "h1": {
+   "text": "Six in the morning. Row three.",
+   "dur": 1.835,
+   "loud_before": -22.0
+  },
+  "h2": {
+   "text": "Five plants, and yesterday's note just says: some yellowing.",
+   "dur": 3.79,
+   "loud_before": -22.7
+  },
+  "h3": {
+   "text": "Which plant? Which leaf? By the time I find it again, the cool part of the day is gone.",
+   "dur": 6.395,
+   "loud_before": -22.4
+  },
+  "i1": {
+   "text": "What if the row could remember for me, right where it grows?",
+   "dur": 3.425,
+   "loud_before": -21.6
+  },
+  "w1": {
+   "text": "I walk the row. I pinch a plant, and a card opens beside the leaf.",
+   "dur": 3.88,
+   "loud_before": -23.1
+  },
+  "w2": {
+   "text": "Plant two. A suggestion: leaf spot, maybe. It shows how sure it is, and it leaves the call to me.",
+   "dur": 7.695,
+   "loud_before": -23.2
+  },
+  "m1": {
+   "text": "So I mark what I see. Spots get a triangle, and a stake on the stem.",
+   "dur": 4.59,
+   "loud_before": -23.0
+  },
+  "m2": {
+   "text": "Plant four: yellowing gets a square. Shape and word, never colour alone.",
+   "dur": 6.22,
+   "loud_before": -23.4
+  },
+  "m3": {
+   "text": "When I look back, the row shows me where the trouble is.",
+   "dur": 3.225,
+   "loud_before": -23.6
+  },
+  "p1": {
+   "text": "At the end of the row, a short summary. The plants I flagged are glowing.",
+   "dur": 4.605,
+   "loud_before": -23.3
+  },
+  "p2": {
+   "text": "Then the bed itself becomes the map. Section two is dry, so that's where the water goes.",
+   "dur": 5.835,
+   "loud_before": -23.6
+  },
+  "p3": {
+   "text": "A possible nitrogen pattern near plant four? That's a question for a soil test, not a guess.",
+   "dur": 6.43,
+   "loud_before": -23.8
+  },
+  "l1": {
+   "text": "I leave with a plan, and the plan stays in the row. Water here. Re-check there. A soil test by plant four.",
+   "dur": 7.91,
+   "loud_before": -23.0
+  },
+  "e1": {
+   "text": "Tomorrow at six, I won't be hunting for yesterday's note. The row will tell me where to start.",
+   "dur": 4.715,
+   "loud_before": -22.7
+  },
+  "e2": {
+   "text": "Fieldsight. Your field, read at a glance.",
+   "dur": 3.635,
+   "loud_before": -23.5
+  },
+  "c1": {
+   "text": "We built it with Lens Studio's AI tools: a design brief, a scene built through M C P, and tests that walk the row for us.",
+   "dur": 8.445,
+   "loud_before": -23.7
+  },
+  "c2": {
+   "text": "Twelve of twelve checks, three runs in a row.",
+   "dur": 2.99,
+   "loud_before": -23.0
+  }
+ }
+}

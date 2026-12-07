@@ -2,9 +2,11 @@
 status: draft
 ---
 
-# Leaf Scout
+# Fieldsight
 
-DRAFT — awaiting Saurabh's review. Nothing here has been approved by Saurabh. Assumptions are labelled. Updated by the L4 submission lane to match the build on disk (a crop row, not the original tabletop sample station).
+*Your field, read at a glance.* Fieldsight is the Lens's name; "Leaf Scout" is its working name and the name of the Lens Studio project folder (`Leaf Scout/`), which is not renamed because that would break paths. The scene text inside the Lens may still say "Leaf Scout".
+
+DRAFT — awaiting Saurabh's review. Nothing here has been approved by Saurabh. Assumptions are labelled. Updated to match the build on disk (a crop row on a timber raised bed, not the original tabletop sample station).
 
 ## The one spatial moment
 
@@ -18,11 +20,11 @@ A grower walks a crop row in their own space and pinches **Mark what I see** at 
 
 ## Product or overlay
 
-A scouting companion for a single row of five synthetic chilli plants. Everything in the demo is simulated and labelled: the row ("SIMULATED ROW · synthetic plants"), leaf recognition ("Stand-in for leaf recognition"), the AI suggestion ("Simulated AI suggestion", fixed table), soil values ("sample values"), and the expert hand-off ("simulated", nothing sent). The scene around the row is Lens Studio's "Evening Outdoor" Preview scene, described as a **simulated scene in Lens Studio Preview**. It is a structured scouting record for a human expert: no diagnosis, no prescription, no dosage.
+A scouting companion for a single row of five synthetic chilli plants on a 4.6 m × 0.72 m timber raised bed. Everything in the demo is simulated and labelled: the row ("SIMULATED ROW · synthetic plants"), leaf recognition ("Stand-in for leaf recognition"), the AI suggestion ("Simulated AI suggestion", fixed table), soil values ("sample values"), and the expert hand-off ("simulated", nothing sent). The scene around the row is Lens Studio's "Evening Outdoor" Preview scene, described as a **simulated scene in Lens Studio Preview**. It is a structured scouting record for a human expert: no diagnosis, no prescription, no dosage.
 
 ## The flow
 
-1. **Arrival.** The soil bed and plants grow in with a settle, a ring of light sweeps down the row, then the title **Leaf Scout**; after a beat, the greeting ("Walk the row. At each plant, pinch Mark what I see.") and **Start scouting**. Note: "Simulated row · you make the call / Nothing is diagnosed or sent."
+1. **Arrival.** The soil bed and plants grow in with a settle, a ring of light sweeps down the row, then the title (still "Leaf Scout" on screen in the current scene); after a beat, the greeting ("Walk the row. At each plant, pinch Mark what I see.") and **Start scouting**. Note: "Simulated row · you make the call / Nothing is diagnosed or sent."
 2. **Walk and mark.** Walking up to a plant shows the prompt "Plant N / Stand-in for leaf recognition" with **Mark what I see**. A pinch opens the card beside the plant's target leaf: healthy reference leaf, dashed leader and "this leaf", the **Simulated AI suggestion** (e.g. "Leaf spot · 72% confidence", an example leaf of that issue, "Confirm with extension officer"), and three choices: **▲ Spots**, **■ Yellowing**, **● Looks healthy**, plus **Back** and (on a marked plant) **Clear mark**. The grower's choice always wins.
 3. **Marks.** Tape, stake, shape + word label. Flagged marks (Spots, Yellowing) also grow a short beacon, tall in the summary. After a mark, the prompt rests about 1.6 s, then offers "Pinch to change".
 4. **Row end.** Walking to the ring at the row end (or **Review row**) opens the summary where the grower stands: "N of 5 checked · M flagged", a pip per plant (▲ ■ ● or ○), the flagged lines, and "Look back: flagged plants glow".
@@ -33,7 +35,7 @@ A scouting companion for a single row of five synthetic chilli plants. Everythin
 
 ## Where things live
 
-- The row runs away from the grower on the ground (found with World Query, else assumed 150 cm below eye). Plants are about 85 cm apart.
+- The raised bed runs away from the grower on the ground (found with World Query, else assumed 150 cm below eye). Plants are 85 cm apart.
 - The card sits beside the target leaf on the aisle side, never over it; a plant offers its prompt when the grower is within 1.5 m. Panels (intro, summary, hand-off, map, finish) appear about 0.8–1 m ahead, a little below eye level, facing the grower.
 - The field map lies on the soil bed; the plan stakes stand a little nearer the grower than each plant so they never cover the leaf.
 
@@ -47,7 +49,7 @@ The intro shows alone first, then the greeting and Start. The plant prompt shows
 
 ## Done criteria
 
-Verified or pending status for each is in `lens-source/verification.md`.
+Verified or pending status for each is in `lens-source/verification.md` (LEAF 12 of 12 on the final build; the open items are listed there).
 
 1. **C1 Arrival and onboarding.** At launch see the title, then the greeting and Start, with "Simulated row · you make the call / Nothing is diagnosed or sent". No plant prompt before Start.
 2. **C2 Mark.** Walking to a plant offers "Mark what I see" with "Stand-in for leaf recognition". One pinch opens the card beside that plant's leaf. Choosing leaves a mark on that stem only, with a shape symbol.
